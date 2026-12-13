@@ -62,6 +62,9 @@ table{border-collapse:collapse;margin-top:8px;font-size:13px}td,th{border-bottom
 .hl{border-left:4px solid var(--red);background:var(--red2s);padding:10px 14px;margin:6px 0 10px;border-radius:0 6px 6px 0}.hl b{display:block;font:900 18px/1.5 "Zen Kaku Gothic New",sans-serif;color:var(--red)}.hl span{font-size:13.5px;color:var(--sub)}
 .chart .rd{fill:var(--red)}.chart text.v{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}.key i.ln{height:2px;width:16px;background:var(--red);vertical-align:3px;border-radius:0}
 :root{--red2s:light-dark(#fbe9ea,#2a1416)}
+.pv3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:4px 0 14px}.pv3h{grid-column:1/-1;margin:0;font-weight:700;font-size:14px}
+.pv3 div{background:var(--soft);border-top:3px solid var(--ink);border-radius:0 0 6px 6px;padding:10px 12px}.pv3 b{display:block;font:900 17px/1.4 "Zen Kaku Gothic New",sans-serif}.pv3 span{font-size:13px;color:var(--sub)}
+@media(max-width:600px){.pv3{grid-template-columns:1fr}}
 </style>
 </head><body>
 
@@ -88,6 +91,11 @@ table{border-collapse:collapse;margin-top:8px;font-size:13px}td,th{border-bottom
   <div class="kpi">
     <h3>② PIVOT前後の売上・粗利の推移（年間）</h3>
     <p class="why">2019年にフィンテック以外の全事業を売却し、売上の大きさではなく粗利の額と率を伸ばす会社に変わりました。</p>
+    <div class="pv3"><p class="pv3h">2019年のPIVOTで重視した3つ</p>
+      <div><b>市場性</b><span>10年後も成長し続ける大きな市場であること</span></div>
+      <div><b>成長性</b><span>流通総額を伸ばし続けられること</span></div>
+      <div><b>利益性</b><span>売上の大きさではなく、利益性・生産性の高いビジネスモデルであること</span></div>
+    </div>
     <div class="hl"><b>2027年9月期は、過去最高の粗利額 23.0億円を予想</b><span>これまでの最高はリアルワールド時代の2016年9月期 20.8億円。社員は約5分の1（250名→約50名）で上回る見込みです。</span></div>
     <div class="chart tall" id="c0"></div>
     <div class="key"><span><i style="background:var(--g1)"></i>売上収益</span><span><i style="background:var(--ink)"></i>粗利額</span><span><i class="ln"></i>粗利率（右の数字）</span><span><i style="background:var(--pv)"></i>PIVOT以降</span><span>点線：これまでの最高粗利 20.8億円</span></div>
