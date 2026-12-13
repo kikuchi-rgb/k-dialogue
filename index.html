@@ -118,6 +118,14 @@ details[open] summary{border-bottom:1px solid var(--line)}
 .pin b{display:block;font:700 18px/1.4 "Noto Sans JP",sans-serif;margin:4px 0}
 .pin small{font-size:13px;color:var(--sub)}
 .pin .k{font-size:13px;color:var(--red);font-weight:700}
+.irs{border-collapse:collapse;width:100%;max-width:720px;font-size:15px}
+.irs th,.irs td{border-bottom:1px solid var(--line);padding:12px 10px;text-align:left;vertical-align:top}
+.irs th{font-size:13px;color:var(--sub);font-weight:500}
+.irs td:first-child{white-space:nowrap;font-weight:700;width:9em}
+.irs tr.done td{color:var(--sub)}
+.irs .st{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:3px;padding:1px 6px;margin-left:8px;color:var(--sub);font-weight:500}
+.irs .st.nx{border-color:var(--red);color:var(--red)}
+.irs td.tbd{font-weight:500;color:var(--sub)}
 footer{border-top:1px solid var(--line);font-size:13px;color:var(--sub)}
 @media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}.qa{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}.pin{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.fig{height:230px}}
@@ -152,6 +160,20 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--sub)}
     <a href="https://youtube.com/live/LHjEnHJuCgE"><span class="k">動画</span><b>決算説明会（YouTube「1UP投資部屋」ライブ配信）</b><small>2026年11月30日</small></a>
     <a href="https://www2.jpx.co.jp/disc/36910/140120261113579668.pdf"><span class="k">開示資料</span><b>2026年9月期 決算短信</b><small>2026年11月13日</small></a>
   </div>
+</div></section>
+
+<section class="band sec" style="padding-top:0"><div class="wrap">
+  <h2>IRスケジュール</h2>
+  <p class="d">決算発表・株主総会などの予定です。日程は変更になる場合があります。</p>
+  <table class="irs">
+    <thead><tr><th>日付</th><th>内容</th></tr></thead>
+    <tbody>
+      <tr class="done"><td>2026年11月13日</td><td>2026年9月期 通期決算発表<span class="st">済</span></td></tr>
+      <tr class="done"><td>2026年11月30日</td><td>決算説明会（YouTubeライブ）<span class="st">済</span></td></tr>
+      <tr><td class="tbd">決まり次第掲載</td><td>定時株主総会<span class="st nx">次回</span></td></tr>
+      <tr><td class="tbd">決まり次第掲載</td><td>2027年9月期 第1四半期決算発表</td></tr>
+    </tbody>
+  </table>
 </div></section>
 
 <section class="band sec" id="qa-sec"><div class="wrap">
