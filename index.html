@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>CEO DIALOGUE</title>
-<meta name="claude:search" content="デジタルプラスのIRページに置く「CEO DIALOGUE／株主との対話」の試作。代表の発信（Xでの回答、ブログ、個人レポート、動画、採用事例、決算資料）をカテゴリ別に一か所にまとめる。発信の年表と、株主からの質問への回答を、新着とテーマ別に整理したQ&Aページ。">
+<title>CEO DIALOGUE｜デジタルプラス（3691）</title>
+<meta name="claude:search" content="デジタルプラスのIRページに置く「CEO DIALOGUE／株主の皆様との対話」の試作。代表の発信（Xでの回答、ブログ、個人レポート、動画、採用事例、決算資料）をカテゴリ別に一か所にまとめる。発信の年表と、株主からの質問への回答を、新着とテーマ別に整理したQ&Aページ。">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
@@ -21,6 +21,7 @@ a{color:inherit}
 .band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .head{background:var(--dark);color:#f3f2ef;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(28px,4vw,52px))}
 .top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px 48px;align-items:end}
+.co{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 14px;font-weight:700;font-size:15px;color:#f3f2ef}.co b{font-size:12px;font-weight:700;color:#fff;background:var(--red);padding:2px 8px;border-radius:3px;letter-spacing:.04em}
 .crumb{font-size:13px;color:#b9b8b3;margin:0 0 10px}
 h1{font:900 clamp(34px,5vw,52px)/1.08 "Zen Kaku Gothic New",sans-serif;letter-spacing:-.02em;margin:0}
 h1 span{display:block;font-size:.42em;font-weight:700;letter-spacing:0;margin-top:12px;color:#d8d6d0}
@@ -126,19 +127,20 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--sub)}
 <header class="band head"><div class="wrap">
   <div class="top">
     <div>
+      <p class="co">株式会社デジタルプラス<b>東証グロース 3691</b></p>
       <p class="crumb">IR情報 ／ CEO DIALOGUE</p>
-      <h1>CEO DIALOGUE<span>株主との対話 ｜ 代表取締役社長 菊池誠晃</span></h1>
+      <h1>CEO DIALOGUE<span>株主の皆様との対話 ｜ 代表取締役社長 菊池誠晃</span></h1>
     </div>
     <div>
       <p class="lead">X、ブログ、動画などで発信してきた内容と、株主・投資家の皆さまからいただいたご質問への回答を、テーマごとにまとめています。</p>
-      <p class="note">掲載内容は各発信の時点のものです。株式の売買を勧めるものではありません。正式な情報は適時開示・決算資料をご確認ください。</p>
+      <p class="note">掲載内容は各発信の時点のものです。当社へのご理解を深めていただくためのページです。投資に関するご判断は、ご自身でお願いいたします。正式な情報は適時開示・決算資料をご確認ください。</p>
     </div>
   </div>
   <div class="figs" id="figs"></div>
 </div></header>
 
 <section class="band tl"><div class="wrap">
-  <div class="tlh"><h2>発信の年表</h2><span style="font-size:13px;color:var(--sub)">2026年10月〜12月 ／ 点を押すと各発信へ移動</span></div>
+  <div class="tlh"><h2>発信の年表</h2><span style="font-size:13px;color:var(--sub)">2026年10月中旬〜 ／ 点を押すと各発信へ移動</span></div>
   <div class="fig" id="tl" aria-label="2026年10月から12月までの発信を、X回答・ブログ・個人レポート・動画と開示の4つのレーンに並べた年表"></div>
 </div></section>
 
@@ -288,14 +290,14 @@ document.getElementById('jump').innerHTML=C.map((c,i)=>`<a href="#cat${i}">${esc
 const item=q=>`<li><a href="${esc(q.h)}"><span class="dt">${esc(q.d)}<span class="ch">${esc(q.ch)}</span></span><span class="t">${esc(q.t)}<span class="s">${esc(q.s)}</span></span></a></li>`;
 document.getElementById('cats').innerHTML=C.map((c,i)=>{const l=ALL.filter(q=>q.c===c);const rest=l.slice(SHOW);return `<section class="cat" id="cat${i}"><h4>${esc(c)}<small>${l.length}件</small></h4><ul class="list">${l.slice(0,SHOW).map(item).join('')}</ul>${rest.length?`<details><summary>残り${rest.length}件を見る</summary><ul class="list">${rest.map(item).join('')}</ul></details>`:''}</section>`}).join('');
 
-const md=s=>{const [m,d]=s.split('/').map(Number);return (Date.UTC(2026,m-1,d)-Date.UTC(2026,9,1))/864e5};
+const md=s=>{const [m,d]=s.split('/').map(Number);return (Date.UTC(2026,m-1,d)-Date.UTC(2026,9,15))/864e5};
 const LANES=[['X回答',QA.map(q=>[q[0],X(q[1])]),'var(--red)'],['ブログ',BLOG.map(b=>[b[0],'https://ameblo.jp/realworld/entry-'+b[1]+'.html']),'var(--ink)'],['個人レポート',TAB.map(b=>[b[0],'https://k-legend.com/tabula/report/'+b[1]+'.html']),'var(--sub)'],['動画・開示',VID.filter(v=>v[0]===2026&&Number(v[1].split('/')[0])>=10).map(v=>[v[1],YT(v[2])]).concat([['11/13','https://www2.jpx.co.jp/disc/36910/140120261113579668.pdf']]),'#2f6db5']];
 const box=document.getElementById('tl');
 const draw=()=>{
-  const W=box.clientWidth,H=box.clientHeight,L=W<520?84:112,R=12,T=24,B=30,span=70;
+  const W=box.clientWidth,H=box.clientHeight,L=W<520?84:112,R=24,T=24,B=30,span=61;
   const x=d=>L+(W-L-R)*md(d)/span,lh=(H-T-B)/LANES.length;
   let s='';
-  ['10/1','10/15','11/1','11/15','12/1'].forEach((t,i)=>{if(W<520&&i%2)return;const xx=x(t);s+=`<line x1="${xx}" x2="${xx}" y1="${T-6}" y2="${H-B}" stroke="var(--line)"/><text x="${xx}" y="${H-10}" text-anchor="middle">${t}</text>`});
+  ['10/15','11/1','11/15','12/1','12/15'].forEach((t,i)=>{if(W<520&&i%2)return;const xx=x(t);s+=`<line x1="${xx}" x2="${xx}" y1="${T-6}" y2="${H-B}" stroke="var(--line)"/><text x="${xx}" y="${H-10}" text-anchor="middle">${t}</text>`});
   const kx=x('11/13');s+=`<line x1="${kx}" x2="${kx}" y1="${T-10}" y2="${H-B}" stroke="var(--red)" stroke-dasharray="4 4"/><text x="${kx+6}" y="${T-8}" style="fill:var(--red)">決算発表 11/13</text>`;
   LANES.forEach((ln,i)=>{const y=T+lh*i+lh/2;s+=`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="var(--line)" stroke-width="6" stroke-linecap="round"/><text x="0" y="${y+5}">${ln[0]}</text>`;
     const cnt={};ln[1].forEach(p=>{const k=p[0];cnt[k]=(cnt[k]||0)+1;const n=cnt[k]-1,off=n?((n%2?-1:1)*Math.ceil(n/2)*Math.min(6,lh/7)):0;s+=`<a href="${esc(p[1])}"><circle cx="${x(k)}" cy="${y-off}" r="${W<520?5:6.5}" fill="${ln[2]}" stroke="var(--soft)" stroke-width="2"><title>${esc(ln[0]+' '+k)}</title></circle></a>`})});
