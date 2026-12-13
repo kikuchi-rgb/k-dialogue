@@ -59,6 +59,9 @@ table{border-collapse:collapse;margin-top:8px;font-size:13px}td,th{border-bottom
 .ev li{display:flex;gap:8px;align-items:baseline;border-bottom:1px solid var(--line);padding:4px 0}.ev b{font-size:12px;color:var(--sub)}.ev span{color:var(--sub);white-space:nowrap}.ev em{font-style:normal;font-size:11.5px;border:1px solid var(--line);border-radius:3px;padding:0 5px;white-space:nowrap}.ev em.r{color:var(--red);border-color:var(--red)}
 @media(max-width:700px){.ev{grid-template-columns:1fr}}
 :root{--g1:light-dark(#d9d6d0,#4a4a52);--g2:light-dark(#8a8a92,#8a8a92);--pv:light-dark(#fbe9ea,#2a1416)}
+.hl{border-left:4px solid var(--red);background:var(--red2s);padding:10px 14px;margin:6px 0 10px;border-radius:0 6px 6px 0}.hl b{display:block;font:900 18px/1.5 "Zen Kaku Gothic New",sans-serif;color:var(--red)}.hl span{font-size:13.5px;color:var(--sub)}
+.chart .rd{fill:var(--red)}.chart text.v{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}.key i.ln{height:2px;width:16px;background:var(--red);vertical-align:3px;border-radius:0}
+:root{--red2s:light-dark(#fbe9ea,#2a1416)}
 </style>
 </head><body>
 
@@ -75,60 +78,53 @@ table{border-collapse:collapse;margin-top:8px;font-size:13px}td,th{border-bottom
   <p class="rough">ラフ（未公開）：<b>灰色の帯</b>の数字は仮・概算です。<b>点線の枠</b>はデータを集めてから入れます。</p>
 
   <div class="kpi first">
-    <h3>① PIVOT前後の売上・粗利の推移（年間）</h3>
-    <p class="why">2019年にフィンテック以外の全事業を売却し、売上の大きさではなく粗利の額と率を伸ばす会社に変わりました。</p>
-    <div class="chart tall" id="c0"></div>
-    <div class="key"><span><i style="background:var(--g1)"></i>売上収益</span><span><i style="background:var(--ink)"></i>粗利額</span><span><i style="background:var(--pv)"></i>PIVOT以降</span></div>
-    <div class="chart mini" id="c0r"></div>
-    <p class="cap">粗利率（%）</p>
-    <p class="est">概算：売上・粗利の額は決算説明資料P37のグラフの目盛りから読み取った値。正式な数字は有価証券報告書で差し替えます。</p>
-  </div>
-
-  <div class="kpi">
-    <h3>② 流通総額と流通粗利率の推移</h3>
-    <p class="why">四半期の流通総額は26四半期連続で成長。流通を優先して率が下がっても、3%は下回らない方針です。</p>
-    <div class="chart" id="c2"></div>
-    <p class="cap">四半期の流通総額（百万円）</p>
-    <div class="chart mini" id="c3"></div>
-    <p class="cap">年間の流通粗利率（%）／点線は最低ライン3%</p>
-  </div>
-
-  <div class="kpi">
-    <h3>③ 売上・粗利・営業利益の推移（四半期／PIVOT前とフィンテック専業後に二分）</h3>
-    <div class="ph">ここに入れるもの：決算資料でいつも使っている四半期推移のグラフ。左にPIVOT前（リアルワールド時代）、右に純フィンテック後を並べ、売上・粗利・営業利益を同じ目盛りで比べます。<br><b>必要なデータ：</b>四半期ごとの売上・粗利・営業利益（決算資料の元データ）</div>
-  </div>
-
-  <div class="kpi">
-    <h3>④ キャッシュフローの推移と状態</h3>
-    <div class="ph">ここに入れるもの：営業・投資・財務キャッシュフローの年間推移と、期末の現金。預り金（お客様からお預かりしているお金）を除いた「自由に使える現金」も分けて見せます。<br><b>手元の数字：</b>現金及び現金同等物 2025年9月末 1,112百万円 → 2026年9月末 3,237百万円（預り金を含む）<br><b>必要なデータ：</b>キャッシュフロー計算書（決算短信・有価証券報告書）</div>
-  </div>
-
-  <div class="kpi">
-    <h3>⑤ 社員数と社員1人当たりの流通総額（生産性）</h3>
-    <div class="prod">
-      <div class="tile"><small>PIVOT前（2016年9月期）</small><b>250<i>名</i></b><span>粗利20.8億円／1人当たり粗利 約830万円</span></div>
-      <div class="arrow">→</div>
-      <div class="tile"><small>2027年9月期（予想）</small><b>約50<i>名</i></b><span>粗利23.0億円／1人当たり粗利 約4,600万円</span></div>
-    </div>
-    <div class="ph" style="margin-top:12px">ここに入れるもの：年度ごとの社員数（棒）と、社員1人当たりの流通総額（別の小さなグラフ）。<br><b>必要なデータ：</b>各年度末の社員数</div>
-  </div>
-
-  <div class="kpi">
-    <h3>⑥ 平均年収の推移</h3>
-    <div class="ph">ここに入れるもの：平均年間給与の推移。生産性が上がった分を社員に還元できているかを示します。<br><b>必要なデータ：</b>有価証券報告書「従業員の状況」の平均年間給与</div>
-  </div>
-
-  <div class="kpi">
-    <h3>⑦ ROIC（投下資本利益率）</h3>
-    <div class="ph">ここに入れるもの：ROICの推移と、目指す水準。<br><b>計算方法（案）：</b>税引後営業利益 ÷（有利子負債＋自己資本）。預り金は投下資本に含めない。<br><b>必要なデータ：</b>各年度の営業利益・税率・有利子負債・自己資本</div>
-  </div>
-
-  <div class="kpi">
-    <h3>⑧ 株価の推移と開示</h3>
+    <h3>① 株価の推移と開示</h3>
     <p class="why">株価の線の上に、決算発表や大型案件などの開示を点で示します。点を押すと、その日に何を開示したかが出ます。</p>
     <p class="rough sm">株価の線はイメージ（ダミー）です。開示の点は実際の日付。</p>
     <div class="chart" id="c8"></div>
     <ul class="ev" id="ev"></ul>
+  </div>
+
+  <div class="kpi">
+    <h3>② PIVOT前後の売上・粗利の推移（年間）</h3>
+    <p class="why">2019年にフィンテック以外の全事業を売却し、売上の大きさではなく粗利の額と率を伸ばす会社に変わりました。</p>
+    <div class="hl"><b>2027年9月期は、過去最高の粗利額 23.0億円を予想</b><span>これまでの最高はリアルワールド時代の2016年9月期 20.8億円。社員は約5分の1（250名→約50名）で上回る見込みです。</span></div>
+    <div class="chart tall" id="c0"></div>
+    <div class="key"><span><i style="background:var(--g1)"></i>売上収益</span><span><i style="background:var(--ink)"></i>粗利額</span><span><i class="ln"></i>粗利率（右の数字）</span><span><i style="background:var(--pv)"></i>PIVOT以降</span><span>点線：これまでの最高粗利 20.8億円</span></div>
+    <p class="est">概算：売上・粗利の額は決算説明資料P37のグラフの目盛りから読み取った値。正式な数字は有価証券報告書で差し替えます。</p>
+  </div>
+
+  <div class="kpi">
+    <h3>③ 流通総額と流通粗利率の推移</h3>
+    <p class="why">四半期の流通総額は26四半期連続で成長。流通を優先して率が下がっても、3%は下回らない方針です。</p>
+    <div class="chart tall" id="c2"></div>
+    <div class="key"><span><i style="background:var(--ink)"></i>流通総額（百万円）</span><span><i class="ln"></i>流通粗利率</span><span>点線：最低ライン3%</span></div>
+  </div>
+
+  <div class="kpi">
+    <h3>④ 売上・粗利・営業利益の推移（四半期／PIVOT前とフィンテック専業後に二分）</h3>
+    <div class="ph">ここに入れるもの：決算資料でいつも使っている四半期推移のグラフ。左にPIVOT前（リアルワールド時代）、右に純フィンテック後を並べ、売上・粗利・営業利益を同じ目盛りで比べます。<br><b>必要なデータ：</b>四半期ごとの売上・粗利・営業利益（決算資料の元データ）</div>
+  </div>
+
+  <div class="kpi">
+    <h3>⑤ キャッシュフローの推移と状態</h3>
+    <div class="ph">ここに入れるもの：営業・投資・財務キャッシュフローの年間推移と、期末の現金。預り金（お客様からお預かりしているお金）を除いた「自由に使える現金」も分けて見せます。<br><b>手元の数字：</b>現金及び現金同等物 2025年9月末 1,112百万円 → 2026年9月末 3,237百万円（預り金を含む）<br><b>必要なデータ：</b>キャッシュフロー計算書（決算短信・有価証券報告書）</div>
+  </div>
+
+  <div class="kpi">
+    <h3>⑥ 社員数と1人当たりの流通総額（生産性）</h3>
+    <p class="why">PIVOT後の2020年からを見ます。1人当たりの流通総額＝流通総額÷従業員数。少ない人数で流通を大きくできているかを示します。</p>
+    <div class="ph">ここに入れるもの：2020年以降の年度ごとの従業員数（棒）と、1人当たりの流通総額（折れ線を重ねる）。<br><b>データの出どころ：</b>近く公開する「事業計画及び成長可能性に関する説明資料」（従業員数のデータは諸星さん）。公開されたら、その数字を使って入れます。</div>
+  </div>
+
+  <div class="kpi">
+    <h3>⑦ 平均年収の推移</h3>
+    <div class="ph">ここに入れるもの：平均年間給与の推移。生産性が上がった分を社員に還元できているかを示します。<br><b>必要なデータ：</b>有価証券報告書「従業員の状況」の平均年間給与</div>
+  </div>
+
+  <div class="kpi">
+    <h3>⑧ ROIC（投下資本利益率）</h3>
+    <div class="ph">ここに入れるもの：ROICの推移と、目指す水準。<br><b>計算方法（案）：</b>税引後営業利益 ÷（有利子負債＋自己資本）。預り金は投下資本に含めない。<br><b>必要なデータ：</b>各年度の営業利益・税率・有利子負債・自己資本</div>
   </div>
 
   <p class="src">出典：<a href="https://digital-plus.co.jp/assets/pdf/irnews/20261113/001.pdf">2026年9月期 通期 決算説明資料</a>、当社ニュース。流通粗利率はデジタル&を除く。予想・目標は当社の計画で、達成を約束するものではありません。</p>
@@ -188,14 +184,45 @@ function stock(){
   box.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${s}</svg>`;
 }
 $('ev').innerHTML=EV.map((e,i)=>`<li><b>${i+1}</b><span>${e[0].slice(5).replace('-','/')}</span><em class="${e[1]==='決算'?'r':''}">${e[1]}</em>${e[2]}</li>`).join('');
+const GP=SALES.map((v,i)=>+(v*GMR[i]/100).toFixed(1));GP[10]=20.8;GP[19]=7.5;GP[20]=13.6;GP[21]=23.0;
+const QR=[3.5,3.8,4.2,5.2,5.4,5.2,5.3,5.9,6.4,7.7,5.0,5.4,4.7,3.7,3.8,4.8,5.2,4.1,3.1,4.6,5.1,4.6,3.3,2.7];
+// 棒＋率の折れ線を1枚に重ねる（率は上側の帯に描き、値は点のラベルで示す）
+function combo(id,o){
+  const box=$(id),W=box.clientWidth,H=box.clientHeight,Lp=8,R=8,T=20,B=24,n=o.x.length,step=(W-Lp-R)/n,narrow=W<560;
+  const bmax=Math.max(...o.s.flat())*1.12,yb=v=>T+(H-T-B)*(1-v/bmax);
+  const rTop=T+14,rBot=T+(H-T-B)*o.band,yr=v=>rBot-(rBot-rTop)*(v-o.rmin)/(o.rmax-o.rmin);let s='';
+  if(o.shade!=null){const x0=Lp+step*o.shade;s+=`<rect x="${x0}" y="0" width="${W-R-x0}" height="${H-B}" fill="var(--pv)"/><text x="${x0+6}" y="13" class="v">PIVOT（2019年）以降</text>`}
+  s+=`<line x1="${Lp}" x2="${W-R}" y1="${H-B}" y2="${H-B}" stroke="var(--line)"/>`;
+  if(o.bref!=null)s+=`<line x1="${Lp}" x2="${W-R}" y1="${yb(o.bref)}" y2="${yb(o.bref)}" stroke="var(--red)" stroke-dasharray="3 4" opacity=".7"/>`;
+  if(o.rref!=null)s+=`<line x1="${Lp}" x2="${W-R}" y1="${yr(o.rref)}" y2="${yr(o.rref)}" stroke="var(--sub)" stroke-dasharray="4 4"/><text x="${Lp}" y="${yr(o.rref)+14}">3%</text>`;
+  const k=o.s.length,bw=Math.max(3,Math.min(34,step*0.72/k));
+  o.x.forEach((lab,i)=>{const cx=Lp+step*i+step/2;
+    o.s.forEach((ser,j)=>{const v=ser[i];const x=cx-bw*k/2+bw*j+(k>1?.5:0),w=bw-(k>1?1:0),yy=yb(v),r=Math.min(3,w/2);
+      const f=(o.f&&o.f(i,j))||o.c[j],dash=o.fc&&o.fc(i)?` stroke="var(--red)" stroke-dasharray="3 2" stroke-width="1.2"`:'';
+      s+=`<g><title>${o.tip(i,j)}</title><rect x="${cx-step/2}" y="${T}" width="${step}" height="${H-T-B}" fill="transparent"/><path fill="${f}"${dash} d="M${x},${H-B}V${yy+r}q0,-${r} ${r},-${r}h${w-2*r}q${r},0 ${r},${r}V${H-B}Z"/></g>`});
+    const bl=o.blab&&o.blab(i,narrow);if(bl)s+=`<text class="v${bl.r?' rd':''}" x="${i===n-1?cx+bw*k/2:cx}" y="${yb(Math.max(...o.s.map(z=>z[i])))-6}" text-anchor="${i===n-1?'end':'middle'}">${bl.t}</text>`;
+    if(o.xs(i,narrow))s+=`<text x="${cx}" y="${H-7}" text-anchor="middle">${lab}</text>`});
+  const pts=o.r.map((v,i)=>[Lp+step*i+step/2,yr(v)]);
+  s+=`<polyline fill="none" stroke="var(--red)" stroke-width="2" points="${pts.map(p=>p.join(',')).join(' ')}"/>`;
+  pts.forEach((p,i)=>{s+=`<g><title>${o.rtip(i)}</title><circle cx="${p[0]}" cy="${p[1]}" r="9" fill="transparent"/><circle cx="${p[0]}" cy="${p[1]}" r="${narrow?3:4}" fill="var(--bg)" stroke="var(--red)" stroke-width="2"/></g>`;
+    if(o.rlab(i,narrow))s+=`<text class="v rd" x="${p[0]}" y="${p[1]-9}" text-anchor="middle">${o.r[i].toFixed(o.dec||0)}%</text>`});
+  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${s}</svg>`;
+}
 function all(){
-  bars('c0',{x:Y.map(fyl),s:[SALES,SALES.map((v,i)=>+(v*GMR[i]/100).toFixed(1))],c:['var(--g1)','var(--ink)'],shade:13,
-    f:(i,j)=>i===Y.length-1?(j?'var(--g2)':'var(--g1)'):null,
-    tip:(i,j)=>`${Y[i]}年9月期${i===Y.length-1?'（予想）':''}　${j?'粗利額':'売上収益'}：約${j?(SALES[i]*GMR[i]/100).toFixed(1):SALES[i]}億円（概算）`,
-    lab:i=>[10,20,21].includes(i)?(i==21?'予':'')+'売上'+SALES[i]+'億':'',xs:(i,n)=>!n||i%3===0||i===Y.length-1});
-  line('c0r',{x:Y.map(fyl),v:GMR,u:'%',max:110,shade:13,tip:i=>`${Y[i]}年9月期　粗利率 ${GMR[i]}%`,lab:(i,n)=>[0,10,12,15,20,21].includes(i),xs:()=>false});
-  bars('c2',{x:QX,s:[QV],c:['var(--red)'],tip:i=>`${QX[i].includes('/')?'20'+QX[i]:QX[i]}　四半期流通総額 ${QV[i].toLocaleString()}百万円`,lab:i=>i===QV.length-1||i===19?QV[i].toLocaleString():'',xs:(i,n)=>QX[i].includes('/')&&(!n||i%8===0)});
-  line('c3',{x:RX,v:RV,u:'%',max:7,ref:3,tip:i=>`${RX[i]}　流通粗利率 ${RV[i]}%`,lab:()=>true,xs:()=>true,fc:i=>i>5?'var(--red2)':null});
+  combo('c0',{x:Y.map(fyl),s:[SALES,GP],c:['var(--g1)','var(--ink)'],shade:13,band:.42,rmin:20,rmax:100,r:GMR,bref:20.8,
+    f:(i,j)=>i===Y.length-1&&j===1?'var(--red)':null,fc:i=>i===Y.length-1,
+    tip:(i,j)=>`${Y[i]}年9月期${i===Y.length-1?'（予想）':''}　${j?'粗利額':'売上収益'}：約${j?GP[i]:SALES[i]}億円${[10,20,21].includes(i)||j&&i===19?'':'（概算）'}`,
+    rtip:i=>`${Y[i]}年9月期　粗利率 ${GMR[i]}%`,
+    rlab:(i,n)=>n?[0,10,12,15,21].includes(i):true,
+    blab:(i,n)=>i===10?{t:'粗利20.8億'}:i===21?{t:n?'最高23.0億':'過去最高 粗利23.0億（予）',r:1}:null,
+    xs:(i,n)=>!n||i%3===0||i===Y.length-1});
+  combo('c2',{x:QX,s:[QV],c:['var(--ink)'],band:.45,rmin:2,rmax:8,r:QR,rref:3,dec:1,
+    f:(i)=>i===QV.length-1?'var(--red)':null,
+    tip:i=>`${QX[i].includes('/')?'20'+QX[i]:QX[i]}　流通総額 ${QV[i].toLocaleString()}百万円`,
+    rtip:i=>`${QX[i]}　流通粗利率 ${QR[i]}%`,
+    rlab:(i,n)=>n?[0,9,18,23].includes(i):true,
+    blab:(i,n)=>i===QV.length-1?{t:'11,515',r:1}:(!n&&i%4===3&&i>11)?{t:QV[i].toLocaleString()}:null,
+    xs:(i,n)=>QX[i].includes('/')&&(!n||i%8===0)});
   stock();
 }
 all();addEventListener('resize',all);
