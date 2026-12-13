@@ -23,9 +23,11 @@ a{color:inherit}
 .top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px 48px;align-items:end}
 .co{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 14px;font-weight:700;font-size:15px;color:#f3f2ef}.co b{font-size:12px;font-weight:700;color:#fff;background:var(--red);padding:2px 8px;border-radius:3px;letter-spacing:.04em}
 .crumb{font-size:13px;color:#b9b8b3;margin:0 0 10px}
+.crumb-ceo{display:inline-flex;align-items:baseline;gap:8px;margin-left:16px;padding-left:16px;border-left:1px solid #45444a;color:#d8d6d0;white-space:nowrap}.crumb-ceo b{font-size:16px;color:#fff;letter-spacing:.06em}
+@media(max-width:600px){.crumb{font-size:12px}.crumb-ceo{margin-left:10px;padding-left:10px;gap:5px}.crumb-ceo b{font-size:14px;letter-spacing:.02em}}
+@media(max-width:359px){.crumb-ceo{display:flex;margin:4px 0 0;padding:0;border:0}}
 h1{font:900 clamp(34px,5vw,52px)/1.08 "Zen Kaku Gothic New",sans-serif;letter-spacing:-.02em;margin:0}
 h1 span{display:block;font-size:.42em;font-weight:700;letter-spacing:0;margin-top:12px;color:#d8d6d0}
-.ceo{margin:16px 0 0;font-size:14px;color:#d8d6d0;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}.ceo b{font:900 clamp(24px,3vw,30px)/1.1 "Zen Kaku Gothic New",sans-serif;color:#fff;letter-spacing:.06em}
 .lead{margin:0;color:#dcdad5;font-size:15px}
 .note{margin-top:12px;font-size:13px;color:#a8a7a2}
 .figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:26px}
@@ -137,9 +139,8 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--sub)}
   <div class="top">
     <div>
       <p class="co">株式会社デジタルプラス<b>東証グロース 3691</b></p>
-      <p class="crumb">IR情報 ／ CEO DIALOGUE</p>
+      <p class="crumb">IR情報 ／ CEO DIALOGUE<span class="crumb-ceo">代表取締役社長<b>菊池 誠晃</b></span></p>
       <h1>CEO DIALOGUE<span>株主の皆様との対話</span></h1>
-      <p class="ceo">代表取締役社長<b>菊池 誠晃</b></p>
     </div>
     <div>
       <p class="lead">X、ブログ、動画などで発信してきた内容と、株主・投資家の皆さまからいただいたご質問への回答を、テーマごとにまとめています。</p>
