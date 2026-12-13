@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>CEO DIALOGUE｜代表取締役社長 菊池誠晃｜デジタルプラス（3691）</title>
-<meta name="claude:search" content="デジタルプラスのIRページに置く「CEO DIALOGUE／株主の皆様との対話」の試作。代表の発信（Xでの回答、ブログ、個人レポート、動画、採用事例、決算資料）をカテゴリ別に一か所にまとめる。発信の年表と、株主からの質問への回答を、新着とテーマ別に整理したQ&Aページ。">
+<meta name="claude:search" content="デジタルプラスのIRページに置く「CEO DIALOGUE／株主の皆様との対話のまとめ」の試作。代表の発信（Xでの回答、ブログ、個人レポート、動画、採用事例、決算資料）をカテゴリ別に一か所にまとめる。発信の年表と、株主からの質問への回答を、新着とテーマ別に整理したQ&Aページ。">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
@@ -140,14 +140,13 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--sub)}
     <div>
       <p class="co">株式会社デジタルプラス<b>東証グロース 3691</b></p>
       <p class="crumb">IR情報 ／ CEO DIALOGUE<span class="crumb-ceo">代表取締役社長<b>菊池 誠晃</b></span></p>
-      <h1>CEO DIALOGUE<span>株主の皆様との対話</span></h1>
+      <h1>CEO DIALOGUE<span>株主の皆様との対話のまとめ</span></h1>
     </div>
     <div>
       <p class="lead">X、ブログ、動画などで発信してきた内容と、株主・投資家の皆さまからいただいたご質問への回答を、テーマごとにまとめています。</p>
       <p class="note">掲載内容は各発信の時点のものです。当社へのご理解を深めていただくためのページです。投資に関するご判断は、ご自身でお願いいたします。正式な情報は適時開示・決算資料をご確認ください。</p>
     </div>
   </div>
-  <div class="figs" id="figs"></div>
 </div></header>
 
 <section class="band tl"><div class="wrap">
@@ -302,7 +301,6 @@ document.getElementById('video').innerHTML=VID.slice(0,8).map(vcard).join('')+(V
 document.getElementById('pr').innerHTML=PR.map(b=>`<a class="pc" href="https://digital-plus.co.jp/news/posts/${esc(b[2])}"><span class="lg">${LOGO[b[2]]?`<img src="${LOGO[b[2]]}" alt="${esc(b[1])}のロゴ">`:`<span class="in">${esc(b[1].slice(0,4))}</span>`}</span><span class="pn"><b>${esc(b[1])}<span class="code">${esc(b[4])}</span></b><span class="bd"><span class="mk">${esc(b[3])}</span>${b[5]?'<span class="mk share">シェア型</span>':''}</span><small>2026/${esc(b[0])}</small></span></a>`).join('');
 document.getElementById('oth').innerHTML=OTH.map(b=>`<a class="pc" href="https://digital-plus.co.jp/news/posts/${esc(b[1])}"><span class="lg">${LOGO[b[1]]?`<img src="${LOGO[b[1]]}" alt="${esc(b[2])}のロゴ">`:`<span class="in">${esc(b[2].slice(0,5))}</span>`}</span><span class="pn"><b>${esc(b[2])}</b><small>2026/${esc(b[0])}</small><span class="bd"><span class="mk">${esc(b[4]||'')}</span></span><span class="tt">${esc(b[3])}</span></span></a>`).join('');
 
-document.getElementById('figs').innerHTML=[[QA.length,'件のご回答',1],[BLOG.length,'本のブログ'],[TAB.length,'本のレポート'],[PR.length,'社の株主優待採用']].map(f=>`<div class="fg${f[2]?' r':''}"><b>${f[0]}</b><small>${f[1]}</small></div>`).join('');
 
 const card=q=>`<article class="q"><div class="m"><span class="tag">${esc(q[2])}</span><span>2026/${esc(q[0])}</span></div><h3>${esc(q[3])}</h3><p>${esc(q[4])}</p><a class="x" href="${esc(X(q[1]))}">Xで全文を見る →</a></article>`;
 document.getElementById('qa').innerHTML=QA.slice(0,4).map(card).join('');
