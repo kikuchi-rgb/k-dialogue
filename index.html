@@ -158,7 +158,7 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--sub)}
   <div class="pin">
     <a href="https://ameblo.jp/realworld/entry-12984692577.html"><span class="k">ブログ</span><b>2026年9月期通期決算 〜ブログ再開と、皆さまへのご回答〜</b><small>2026年11月16日</small></a>
     <a href="https://youtube.com/live/LHjEnHJuCgE"><span class="k">動画</span><b>決算説明会（YouTube「1UP投資部屋」ライブ配信）</b><small>2026年11月30日</small></a>
-    <a href="https://www2.jpx.co.jp/disc/36910/140120261113579668.pdf"><span class="k">開示資料</span><b>2026年9月期 決算短信</b><small>2026年11月13日</small></a>
+    <a href="https://digital-plus.co.jp/assets/pdf/irnews/20261113/001.pdf"><span class="k">開示資料</span><b>2026年9月期 通期 決算説明資料</b><small>2026年11月13日</small></a>
   </div>
 </div></section>
 
@@ -313,7 +313,7 @@ const item=q=>`<li><a href="${esc(q.h)}"><span class="dt">${esc(q.d)}<span class
 document.getElementById('cats').innerHTML=C.map((c,i)=>{const l=ALL.filter(q=>q.c===c);const rest=l.slice(SHOW);return `<section class="cat" id="cat${i}"><h4>${esc(c)}<small>${l.length}件</small></h4><ul class="list">${l.slice(0,SHOW).map(item).join('')}</ul>${rest.length?`<details><summary>残り${rest.length}件を見る</summary><ul class="list">${rest.map(item).join('')}</ul></details>`:''}</section>`}).join('');
 
 const md=s=>{const [m,d]=s.split('/').map(Number);return (Date.UTC(2026,m-1,d)-Date.UTC(2026,9,15))/864e5};
-const LANES=[['X回答',QA.map(q=>[q[0],X(q[1])]),'var(--red)'],['ブログ',BLOG.map(b=>[b[0],'https://ameblo.jp/realworld/entry-'+b[1]+'.html']),'var(--ink)'],['個人レポート',TAB.map(b=>[b[0],'https://k-legend.com/tabula/report/'+b[1]+'.html']),'var(--sub)'],['動画・開示',VID.filter(v=>v[0]===2026&&Number(v[1].split('/')[0])>=10).map(v=>[v[1],YT(v[2])]).concat([['11/13','https://www2.jpx.co.jp/disc/36910/140120261113579668.pdf']]),'#2f6db5']];
+const LANES=[['X回答',QA.map(q=>[q[0],X(q[1])]),'var(--red)'],['ブログ',BLOG.map(b=>[b[0],'https://ameblo.jp/realworld/entry-'+b[1]+'.html']),'var(--ink)'],['個人レポート',TAB.map(b=>[b[0],'https://k-legend.com/tabula/report/'+b[1]+'.html']),'var(--sub)'],['動画・開示',VID.filter(v=>v[0]===2026&&Number(v[1].split('/')[0])>=10).map(v=>[v[1],YT(v[2])]).concat([['11/13','https://digital-plus.co.jp/assets/pdf/irnews/20261113/001.pdf']]),'#2f6db5']];
 const box=document.getElementById('tl');
 const draw=()=>{
   const W=box.clientWidth,H=box.clientHeight,L=W<520?84:112,R=24,T=24,B=30,span=61;
