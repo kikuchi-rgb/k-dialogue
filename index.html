@@ -153,6 +153,12 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--sub)}
 </div></section>
 
 <section class="band sec"><div class="wrap">
+  <h2>新着</h2>
+  <p class="d">X・ブログ・個人レポート・動画の最新の発信です。</p>
+  <ul class="list" id="latest"></ul>
+</div></section>
+
+<section class="band sec" style="padding-top:0"><div class="wrap">
   <h2>まずはこちら</h2>
   <p class="d">2026年9月期決算について、最初に読んでいただきたい3つです。</p>
   <div class="pin">
@@ -179,7 +185,7 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--sub)}
 <section class="band sec" id="qa-sec"><div class="wrap">
   <h2>株主・投資家の皆さまへのご回答</h2>
   <p class="d">Xでいただいたご質問を要約し、回答と元の投稿へのリンクを載せています。ご質問者のお名前は掲載していません。</p>
-  <h3 class="sub">新着</h3>
+  <h3 class="sub">最新のご回答</h3>
   <div class="qa" id="qa"></div>
   <h3 class="sub" style="margin-top:36px">テーマ別（Q&A・ブログ・レポート・動画をまとめて）</h3>
   <nav class="jump" id="jump" aria-label="テーマ"></nav>
@@ -310,6 +316,7 @@ const ALL=[].concat(
 ).sort((a,b)=>md2(b.d,b.y)-md2(a.d,a.y));
 document.getElementById('jump').innerHTML=C.map((c,i)=>`<a href="#cat${i}">${esc(c)}<small>${ALL.filter(q=>q.c===c).length}</small></a>`).join('');
 const item=q=>`<li><a href="${esc(q.h)}"><span class="dt">${esc(q.d)}<span class="ch">${esc(q.ch)}</span></span><span class="t">${esc(q.t)}<span class="s">${esc(q.s)}</span></span></a></li>`;
+document.getElementById('latest').innerHTML=ALL.slice(0,6).map(q=>item(q)).join('');
 document.getElementById('cats').innerHTML=C.map((c,i)=>{const l=ALL.filter(q=>q.c===c);const rest=l.slice(SHOW);return `<section class="cat" id="cat${i}"><h4>${esc(c)}<small>${l.length}件</small></h4><ul class="list">${l.slice(0,SHOW).map(item).join('')}</ul>${rest.length?`<details><summary>残り${rest.length}件を見る</summary><ul class="list">${rest.map(item).join('')}</ul></details>`:''}</section>`}).join('');
 
 const md=s=>{const [m,d]=s.split('/').map(Number);return (Date.UTC(2026,m-1,d)-Date.UTC(2026,9,15))/864e5};
