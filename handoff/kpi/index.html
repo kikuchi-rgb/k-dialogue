@@ -1,91 +1,11 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>経営指標｜CEO DIALOGUE｜株式会社デジタルプラス（3691）</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="kpi.css">
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121214);--ink:light-dark(#1c1c20,#ececee);--sub:light-dark(#5b5b63,#a9a9b2);--line:light-dark(#e3e1dc,#2c2c31);--soft:light-dark(#f6f4f0,#1b1b1f);--red:light-dark(#b5000f,#ff4d5a);--red2:light-dark(#f2b8bd,#6b2a30);--dark:light-dark(#1c1c20,#0b0b0d)}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
-a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto}
-.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.head{background:var(--dark);color:#f3f2ef;padding-top:calc(env(safe-area-inset-top,0px) + clamp(28px,4vw,52px))}
-.co{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 14px;font-weight:700;font-size:15px}.co b{font-size:12px;color:#fff;background:var(--red);padding:2px 8px;border-radius:3px;letter-spacing:.04em}
-.crumb{font-size:13px;color:#b9b8b3;margin:0 0 10px}
-.crumb-ceo{display:inline-flex;align-items:baseline;gap:8px;margin-left:16px;padding-left:16px;border-left:1px solid #45444a;color:#d8d6d0;white-space:nowrap}.crumb-ceo b{font-size:16px;color:#fff;letter-spacing:.06em}
-@media(max-width:600px){.crumb{font-size:12px}.crumb-ceo{margin-left:10px;padding-left:10px;gap:5px}.crumb-ceo b{font-size:14px;letter-spacing:.02em}}
-@media(max-width:359px){.crumb-ceo{display:flex;margin:4px 0 0;padding:0;border:0}}
-h1{font:900 clamp(34px,5vw,52px)/1.08 "Zen Kaku Gothic New",sans-serif;letter-spacing:-.02em;margin:0}
-h1 span{display:block;font-size:.42em;font-weight:700;letter-spacing:0;margin-top:12px;color:#d8d6d0}
-.lead{margin:18px 0 0;color:#dcdad5;font-size:15px;max-width:760px}
-.note{margin-top:10px;font-size:13px;color:#a8a7a2;max-width:760px}
-.gnav{display:flex;gap:4px;margin-top:22px;border-bottom:1px solid #45444a}
-.gnav a{padding:8px 14px;font-size:14px;font-weight:700;text-decoration:none;color:#b9b8b3;border-bottom:3px solid transparent;margin-bottom:-1px}
-.gnav a[aria-current]{color:#fff;border-color:var(--red)}
-h2{font:900 clamp(22px,2.6vw,28px)/1.3 "Zen Kaku Gothic New",sans-serif;margin:0 0 6px}
-.d{margin:0 0 18px;color:var(--sub);font-size:14px}
-.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.tile{background:var(--soft);border-radius:8px;padding:16px 18px}
-.tile small{display:block;font-size:13px;color:var(--sub);font-weight:700}
-.tile b{display:block;font:900 clamp(28px,3.4vw,40px)/1.15 "Zen Kaku Gothic New",sans-serif;margin:6px 0 2px}
-.tile b i{font-style:normal;font-size:.45em;margin-left:3px}
-.tile span{font-size:12.5px;color:var(--sub)}
-@media(max-width:800px){.tiles:not(.t3){grid-template-columns:repeat(2,minmax(0,1fr))}}
-.kpi{border-top:1px solid var(--line);padding-top:26px;margin-top:30px}
-.kpi h3{font:900 20px/1.4 "Zen Kaku Gothic New",sans-serif;margin:0}
-.why{margin:4px 0 12px;font-size:14px;color:var(--sub)}
-.chart{width:100%;height:260px}
-.chart svg{display:block;width:100%;height:100%;overflow:visible}
-.chart text{font:12px "Noto Sans JP",sans-serif;fill:var(--sub)}
-.chart .v{fill:var(--ink);font-weight:700}
-.chart .hit:hover+.bar,.chart .bar:hover{opacity:.8}
-.key{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);margin-top:6px}
-.key i{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:5px}
-details.tb{margin-top:8px;font-size:13px}details.tb summary{cursor:pointer;color:var(--sub)}
-table.wide{width:100%;font-size:14.5px;table-layout:fixed}table.wide td,table.wide th{padding:8px 14px}table.wide th:first-child,table.wide td:first-child{width:28%}table.t9 th.cur,table.t9 tr td:nth-child(9){background:var(--red2s)}table.t9 th small{font-weight:400;font-size:11px;color:var(--sub)}table.t9 th.cur small{color:var(--red);font-weight:700}table.t9{font-size:13px;min-width:760px}table.t9 td,table.t9 th{padding:7px 8px}table.t9 th:first-child,table.t9 td:first-child{width:16%}td,th{font-variant-numeric:tabular-nums}
-table{border-collapse:collapse;margin-top:8px;font-size:13px}td,th{border-bottom:1px solid var(--line);padding:4px 12px;text-align:right}th:first-child,td:first-child{text-align:left}
-.prod{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;max-width:720px}
-.prod .tile b{font-size:clamp(26px,3vw,34px)}
-.arrow{font:900 26px "Zen Kaku Gothic New",sans-serif;color:var(--red)}
-.src{font-size:12.5px;color:var(--sub);margin-top:36px;border-top:1px solid var(--line);padding-top:14px}
-.rough{background:#fff4d6;color:#5a4300;border-radius:6px;padding:10px 14px;font-size:14px;margin:0 0 8px}.rough.sm{font-size:12.5px;padding:6px 10px;display:inline-block}
-.kpi.first{border-top:0;margin-top:10px}
-.chart.tall{height:300px}.chart.mini{height:120px;margin-top:6px}
-.cap{margin:2px 0 0;font-size:12.5px;color:var(--sub)}
-.est{margin:8px 0 0;font-size:12.5px;color:#5a4300;background:#fff4d6;display:inline-block;padding:3px 8px;border-radius:4px}
-.ph{border:2px dashed var(--line);border-radius:8px;padding:16px 18px;font-size:14px;color:var(--sub);margin-top:8px}.ph b{color:var(--ink)}
-.ev{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 18px;font-size:13.5px}
-.ev li{display:flex;gap:8px;align-items:baseline;border-bottom:1px solid var(--line);padding:4px 0}.ev b{font-size:12px;color:var(--sub)}.ev span{color:var(--sub);white-space:nowrap}.ev em{font-style:normal;font-size:11.5px;border:1px solid var(--line);border-radius:3px;padding:0 5px;white-space:nowrap}.ev em.r{color:var(--red);border-color:var(--red)}.ev b,.ev span,.ev em{flex-shrink:0}.ev em.b{color:#2563eb;border-color:#2563eb}
-@media(max-width:700px){.ev{grid-template-columns:1fr}}
-:root{--g1:light-dark(#d9d6d0,#4a4a52);--g2:light-dark(#8a8a92,#8a8a92);--pv:light-dark(#fbe9ea,#2a1416)}
-.road{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin:4px 0 6px}.road div{position:relative;background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:12px 14px}.road div:not(:last-child)::after{content:'→';position:absolute;right:-18px;top:50%;transform:translateY(-50%);color:var(--sub);font-weight:700}.road small{display:block;color:var(--sub);font-size:12px}.road b{display:block;font:900 22px/1.3 "Zen Kaku Gothic New",sans-serif;margin:2px 0}.road span{display:block;font-size:13.5px}.road i{display:block;font-style:normal;font-size:12px;color:var(--sub)}.road .now{border:2px solid var(--red)}.road .now em{position:absolute;top:-11px;left:12px;background:var(--red);color:#fff;font-style:normal;font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:10px}.road .end{background:var(--red2s);border-color:var(--red)}.road .end b,.road .end span{color:var(--red)}@media(max-width:700px){.road{grid-template-columns:1fr 1fr}.road div:nth-child(2)::after{content:''}}
-.hl{border-left:4px solid var(--red);background:var(--red2s);padding:10px 14px;margin:6px 0 10px;border-radius:0 6px 6px 0}.hl b{display:block;font:900 18px/1.5 "Zen Kaku Gothic New",sans-serif;color:var(--red)}.hl span{font-size:13.5px;color:var(--sub)}
-.chart .rd{fill:var(--red)}.chart text.v{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}.key i.ln{height:2px;width:16px;background:var(--red);vertical-align:3px;border-radius:0}
-:root{--red2s:light-dark(#fbe9ea,#2a1416)}
-.pv3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:4px 0 14px}.pv3h{grid-column:1/-1;margin:0;font-weight:700;font-size:14px}
-.pv3 div{background:var(--soft);border-top:3px solid var(--ink);border-radius:0 0 6px 6px;padding:10px 12px}.pv3 b{display:block;font:900 17px/1.4 "Zen Kaku Gothic New",sans-serif}.pv3 span{font-size:13px;color:var(--sub)}
-@media(max-width:600px){.pv3{grid-template-columns:1fr}}
-.brk{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--sub);margin-top:10px}.brk b{width:100%;color:var(--ink)}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:24px}.pair h4{margin:0 0 2px;font-size:14px}
-@media(max-width:760px){.pair{grid-template-columns:1fr}}
-.tb2 td,.tb2 th{padding:5px 10px}.fut{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center}@media(max-width:900px){.fut{grid-template-columns:1fr}}.tb2 .now{font-weight:700}.tb2 th{font-weight:700;color:var(--sub)}
-.dom{display:grid;grid-template-columns:1fr;gap:4px 18px;font-size:13.5px;margin-top:8px}.dom div{display:flex;gap:8px;border-bottom:1px solid var(--line);padding:5px 0}.dom em{font-style:normal;font-weight:700;width:1.2em;text-align:center}.dom span{color:var(--sub)}
-@media(max-width:700px){.dom{grid-template-columns:1fr}}
-.tiles.t3{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:600px){.tiles.t3{gap:6px}.tiles.t3 .tile{padding:10px 8px}.tiles.t3 .tile small{font-size:11px;line-height:1.4}.tiles.t3 .tile b{font-size:26px}.tiles.t3 .tile span{font-size:10.5px;line-height:1.4;display:block}}
-.tile.r b{color:var(--red)}.tile.yk{background:#231f20}.tile.yr{background:#b5000f}.tile.yk *,.tile.yr *{color:#fff!important}.tile.yk b,.tile.yr b{text-align:right}
-.sga{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:center}@media(max-width:760px){.sga{grid-template-columns:1fr}}
-.sgak table{width:100%}.sgak td:first-child{white-space:nowrap}.sgak i{display:inline-block;width:11px;height:11px;margin-right:6px;vertical-align:-1px}
-.seg{fill:url(#hatch)}
-.key i.hz{background:repeating-linear-gradient(135deg,#bdbdbd 0 2px,transparent 2px 4px);border:1px solid #bdbdbd}
-.imp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.imp div{background:var(--soft);border-left:4px solid var(--red);padding:12px 14px;border-radius:0 6px 6px 0}.imp b{display:block;color:var(--red);font:900 16px/1.5 "Zen Kaku Gothic New",sans-serif}.imp span{font-size:13.5px;color:var(--sub)}.imp .r{background:var(--red2s);display:flex;align-items:center}
-@media(max-width:760px){.imp{grid-template-columns:1fr}}
-.yut{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);margin-top:14px;align-items:start}@media(max-width:760px){.yut{grid-template-columns:1fr}}
-.tb2 tr.pk td{background:var(--red2s)}.tb2 td.rd{color:var(--red);font-weight:700}
-.side{background:var(--soft);border-radius:6px;padding:12px 14px;font-size:13px}.side b{display:block;margin-bottom:4px}.side em{display:block;font-style:normal;color:var(--red);font-weight:700;margin-top:6px}.side span{display:block;color:var(--sub)}
-.ev a{color:inherit;text-decoration:underline;text-underline-offset:3px}.ev a:hover{color:var(--red)}.pnav{position:sticky;top:0;z-index:20;display:flex;gap:6px;overflow-x:auto;white-space:nowrap;padding:8px max(12px,calc((100% - 1240px)/2));background:var(--bg);border-bottom:1px solid var(--line);scrollbar-width:none;-webkit-overflow-scrolling:touch}.pnav::-webkit-scrollbar{display:none}.pnav a{flex:0 0 auto;font-size:12.5px;padding:4px 10px;border:1px solid var(--line);border-radius:14px;color:var(--ink);text-decoration:none}.pnav a:hover,.pnav a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}h3[id]{scroll-margin-top:52px}
-</style>
+
 </head><body>
 
 <header class="band head"><div class="wrap">
@@ -94,7 +14,7 @@ table{border-collapse:collapse;margin-top:8px;font-size:13px}td,th{border-bottom
   <h1>経営指標<span>CEOが重視している数字</span></h1>
   <p class="lead">流通総額を伸ばし、その先で粗利と利益を大きくする。そのために私が毎回確かめている数字を、開示資料からまとめています。</p>
   <p class="note">数字は事業計画及び成長可能性に関する事項と2026年9月期 通期 決算説明資料によります。予想・目標は当社の計画で、達成を約束するものではありません。</p>
-  <nav class="gnav"><a href="./">対話のまとめ</a><a href="./kpi.html" aria-current="page">経営指標</a></nav>
+  <nav class="gnav"><a href="../">対話のまとめ</a><a href="./" aria-current="page">経営指標</a></nav>
 </div></header>
 
 <nav class="pnav" aria-label="ページ内メニュー"><a href="#k1">①株価</a><a href="#k2">②流通総額</a><a href="#k3">③売上・営業利益</a><a href="#k5">④販管費</a><a href="#k6">⑤生産性</a><a href="#k7">⑥業績と中期目標</a><a href="#k8">⑦10領域</a><a href="#k9">⑧優待利回り</a><a href="#k10">⑨PIVOT前後</a><a href="#k4">⑩減損</a></nav>
@@ -105,9 +25,9 @@ table{border-collapse:collapse;margin-top:8px;font-size:13px}td,th{border-bottom
     <p class="why">左は直近1年の株価と開示、右は上場来の株価です。左の点や下の一覧を押すと、その日の開示資料が開きます。</p>
     <div class="pair">
       <div><h4>直近1年（日々の終値）と開示</h4><div class="chart tall" id="c8"></div>
-        <div class="key"><span><i style="background:var(--ink);height:4px;vertical-align:3px"></i>当社株価（円）</span><span><i style="background:none;border-top:2px dashed #2563eb;height:0;vertical-align:4px"></i>日経平均</span><span><i style="background:none;border-top:2px dashed #e08a00;height:0;vertical-align:4px"></i>グロース250</span></div></div>
+        <div class="key"><span><i data-s="background:var(--ink);height:4px;vertical-align:3px"></i>当社株価（円）</span><span><i data-s="background:none;border-top:2px dashed #2563eb;height:0;vertical-align:4px"></i>日経平均</span><span><i data-s="background:none;border-top:2px dashed #e08a00;height:0;vertical-align:4px"></i>グロース250</span></div></div>
       <div><h4>上場来（月末終値）</h4><div class="chart tall" id="c8a"></div>
-        <div class="key"><span><i style="background:var(--ink);height:4px;vertical-align:3px"></i>当社株価（円）</span></div></div>
+        <div class="key"><span><i data-s="background:var(--ink);height:4px;vertical-align:3px"></i>当社株価（円）</span></div></div>
     </div>
     <ul class="ev" id="ev"></ul>
     <p class="cap">株価は株探の月足・日足の終値（CEO DIALOGUEの更新に合わせて自動で最新にします）。左の日経平均とグロース250は、1年前の当社株価を起点に同じ割合で換算した線です。10/26の騰落率は1UP投資部屋資料P27の数字。青の「外部環境」は自社の開示ではなく、株価に影響した外部の出来事（資料リンクなし）。</p>
@@ -120,7 +40,7 @@ table{border-collapse:collapse;margin-top:8px;font-size:13px}td,th{border-bottom
       <div><h4>四半期</h4><div class="chart tall" id="c2"></div></div>
       <div><h4>年次（9月期・実績）</h4><div class="chart tall" id="c2y"></div></div>
     </div>
-    <div class="key"><span><i style="background:var(--ink)"></i>流通総額（年次は億円・四半期は百万円）</span><span><i class="ln"></i>流通粗利率</span><span>点線：最低ライン3%</span></div>
+    <div class="key"><span><i data-s="background:var(--ink)"></i>流通総額（年次は億円・四半期は百万円）</span><span><i class="ln"></i>流通粗利率</span><span>点線：最低ライン3%</span></div>
   </div>
 
   <div class="kpi">
@@ -128,9 +48,9 @@ table{border-collapse:collapse;margin-top:8px;font-size:13px}td,th{border-bottom
     <p class="why">GAFAメディアからデジマ事業へ転換し、流通総額の拡大に集中。2025年4Qからはフィンテックに完全に集中し、売上は5四半期連続で過去最高。</p>
     <div class="pair">
       <div><h4>フィンテック・デジマの四半期売上推移</h4><div class="chart tall" id="c3a"></div>
-        <div class="key"><span><i style="background:#f28b93"></i>フィンテック</span><span><i style="background:#a6a6a6"></i>デジマ</span><span>単位：百万円</span></div></div>
+        <div class="key"><span><i data-s="background:#f28b93"></i>フィンテック</span><span><i data-s="background:#a6a6a6"></i>デジマ</span><span>単位：百万円</span></div></div>
       <div><h4>営業利益の四半期推移</h4><div class="chart tall" id="c3b"></div>
-        <div class="key"><span><i style="background:#f28b93"></i>還元前営業利益</span><span><i style="background:#6e7f91"></i>株主還元費用</span><span><i class="hz"></i>減損</span><span>単位：百万円</span></div></div>
+        <div class="key"><span><i data-s="background:#f28b93"></i>還元前営業利益</span><span><i data-s="background:#6e7f91"></i>株主還元費用</span><span><i class="hz"></i>減損</span><span>単位：百万円</span></div></div>
     </div>
     <p class="cap">※FY23.1QよりIFRS適用。2026.3Qの営業利益は、非継続事業への分類による寄与（約122百万円）を含む。2026年4Qは還元前営業利益31・株主還元▲26・減損▲37で営業利益▲31。フィンテック・デジマの内訳はグラフからの読み取り。</p>
   </div>
@@ -139,7 +59,7 @@ table{border-collapse:collapse;margin-top:8px;font-size:13px}td,th{border-bottom
     <h3 id="k5">④ 販管費の四半期推移分析</h3>
     <p class="why">4Qは売上拡大で販管費率70%（株主優待引当金を除くと64%）へ低下。人材への投資は継続。</p>
     <div class="pair sga">
-      <div><div class="chart tall" id="c5s" style="height:340px"></div></div>
+      <div><div class="chart tall" id="c5s" data-s="height:340px"></div></div>
       <div class="sgak" id="sgak"></div>
     </div>
     <p class="cap">単位：百万円。棒の上の数字は減損損失を除く販管費の合計。赤い線は販管費率（販管費÷売上）。</p>
@@ -152,16 +72,16 @@ table{border-collapse:collapse;margin-top:8px;font-size:13px}td,th{border-bottom
       <div><h4>通期（FY20〜FY26）：1人当たりの年間流通総額</h4><div class="chart tall" id="c6"></div></div>
       <div><h4>四半期（FY23 1Q〜FY26 4Q）：1人当たりの四半期流通総額</h4><div class="chart tall" id="c6q"></div></div>
     </div>
-    <div class="key"><span><i style="background:var(--g1)"></i>社員数（正社員＋契約社員・人）</span><span><i class="ln"></i>1人当たり流通総額（億円／人）</span></div>
+    <div class="key"><span><i data-s="background:var(--g1)"></i>社員数（正社員＋契約社員・人）</span><span><i class="ln"></i>1人当たり流通総額（億円／人）</span></div>
     <p class="cap">FY26は年間で1人当たり約8.3億円。FY26 4Qは2.95億円／四半期＝年換算 約11.8億円</p>
   </div>
 
   <div class="kpi">
     <h3 id="k7">⑥ 業績の推移と中期目標：2028年に流通総額1,000億円へ</h3>
     <p class="why">流通拡大を優先し、流通粗利率を一時的に低下させても、流通粗利額の絶対成長を目指す。FY27は流通総額550億円〜・還元前営業利益3.75億円、FY28は流通総額1,000億円〜・還元前営業利益12〜25億円。</p>
-    <div class="chart" id="c9" style="height:340px"></div>
-    <div class="key"><span><i style="background:var(--soft);border:1px solid var(--line)"></i>流通総額（億円・背面）</span><span><i style="background:var(--ink)"></i>流通粗利</span><span><i style="background:var(--red)"></i>還元前営業利益（百万円）</span><span>FY27予想・FY28目標は破線</span></div>
-    <div style="overflow-x:auto"><table class="tb2 wide t9">
+    <div class="chart" id="c9" data-s="height:340px"></div>
+    <div class="key"><span><i data-s="background:var(--soft);border:1px solid var(--line)"></i>流通総額（億円・背面）</span><span><i data-s="background:var(--ink)"></i>流通粗利</span><span><i data-s="background:var(--red)"></i>還元前営業利益（百万円）</span><span>FY27予想・FY28目標は破線</span></div>
+    <div data-s="overflow-x:auto"><table class="tb2 wide t9">
       <tr><th>単位：百万円</th><th>FY20</th><th>FY21</th><th>FY22</th><th>FY23</th><th>FY24</th><th>FY25</th><th>FY26<br><small>最新実績</small></th><th class="cur">FY27 予想<br><small>今ここ</small></th><th>FY28 目標</th></tr>
       <tr><td>流通総額</td><td>1,127</td><td>1,747</td><td>2,834</td><td>4,593</td><td>7,279</td><td>12,990</td><td>32,316</td><td>55,000〜</td><td class="now">100,000〜</td></tr>
       <tr><td>流通粗利率</td><td>4.0%</td><td>4.2%</td><td>5.4%</td><td>6.1%</td><td>4.3%</td><td>4.2%</td><td>3.6%</td><td>3.7%</td><td>4.2%</td></tr>
@@ -171,7 +91,7 @@ table{border-collapse:collapse;margin-top:8px;font-size:13px}td,th{border-bottom
       <tr><td>営業利益</td><td>▲320</td><td>▲134</td><td>3</td><td>▲277</td><td>56</td><td>▲3</td><td>12</td><td>300</td><td>―</td></tr>
     </table></div>
     <p class="cap">FY20〜FY26の実績は経営指標シート「年次（新）」、FY27予想・FY28目標は成長可能性資料の数字。流通総額はデジタル&を含む数字。</p>
-    <h4 style="margin:22px 0 8px;font-size:15px">その先：2030年代前半に流通総額1兆円・流通粗利 約200億円</h4>
+    <h4 data-s="margin:22px 0 8px;font-size:15px">その先：2030年代前半に流通総額1兆円・流通粗利 約200億円</h4>
     <div class="road">
       <div><small>FY26 実績</small><b>323億円</b><span>流通粗利 11.7億円</span><i>率 3.6%</i></div>
       <div class="now"><em>今ここ</em><small>FY27 予想（進行中）</small><b>550億円〜</b><span>流通粗利 21億円</span><i>率 3.7%</i></div>
@@ -208,7 +128,7 @@ table{border-collapse:collapse;margin-top:8px;font-size:13px}td,th{border-bottom
       <div class="tile yr"><small>2028年3月<br>700株以上</small><b>14.5<i>%</i></b><span>1人あたり 108,840円</span></div>
     </div>
     <div class="pair yut">
-      <div style="overflow-x:auto"><table class="tb2" style="width:100%">
+      <div data-s="overflow-x:auto"><table class="tb2" data-s="width:100%">
       <tr><th>2028年3月の内訳</th><th>400〜699株</th><th>700株以上</th></tr>
       <tr><td>①3,000万円部分（÷790名）</td><td>37,974円</td><td>37,974円</td></tr>
       <tr><td>②拡充分（4,500万円÷635名）</td><td>―</td><td>70,866円</td></tr>
@@ -233,7 +153,7 @@ table{border-collapse:collapse;margin-top:8px;font-size:13px}td,th{border-bottom
     </div>
     <div class="hl"><b>2027年9月期は、過去最高の粗利額 23.0億円を予想</b><span>これまでの最高はリアルワールド時代の2016年9月期 20.8億円。社員は約5分の1（250名→約50名）で上回る見込みです。</span></div>
     <div class="chart tall" id="c0"></div>
-    <div class="key"><span><i style="background:var(--g1)"></i>売上収益</span><span><i style="background:var(--ink)"></i>粗利額</span><span><i class="ln"></i>粗利率（右の数字）</span><span><i style="background:var(--pv)"></i>PIVOT以降</span><span>点線：これまでの最高粗利 20.8億円</span></div>
+    <div class="key"><span><i data-s="background:var(--g1)"></i>売上収益</span><span><i data-s="background:var(--ink)"></i>粗利額</span><span><i class="ln"></i>粗利率（右の数字）</span><span><i data-s="background:var(--pv)"></i>PIVOT以降</span><span>点線：これまでの最高粗利 20.8億円</span></div>
     <p class="est">2020年以降の売上・粗利は事業計画及び成長可能性に関する事項の数字。2019年以前の額は沿革グラフの目盛りからの概算（資料に数字の記載なし）。</p>
   </div>
 
@@ -245,8 +165,8 @@ table{border-collapse:collapse;margin-top:8px;font-size:13px}td,th{border-bottom
       <div><b>② 開発資産の定期チェック</b><span>自社開発のソフトウェア資産を含め、決算に先立って減損の要否を定期確認し、損失リスクを早めに把握</span></div>
       <div class="r"><b>過去の事業の整理を進め、フィンテックの流通総額拡大に集中</b></div>
     </div>
-    <h4 style="margin:18px 0 4px;font-size:14px">還元前営業利益から営業利益まで（年間）</h4>
-    <div style="overflow-x:auto"><table class="tb2 wide">
+    <h4 data-s="margin:18px 0 4px;font-size:14px">還元前営業利益から営業利益まで（年間）</h4>
+    <div data-s="overflow-x:auto"><table class="tb2 wide">
       <tr><th>単位：百万円</th><th>FY23</th><th>FY24</th><th>FY25</th><th>FY26</th></tr>
       <tr><td><b>還元前営業利益</b></td><td>▲186</td><td>73</td><td>27</td><td class="now">96</td></tr>
       <tr><td>株主還元費用</td><td>▲4</td><td>▲3</td><td>▲3</td><td>▲46</td></tr>
@@ -259,273 +179,7 @@ table{border-collapse:collapse;margin-top:8px;font-size:13px}td,th{border-bottom
   <p class="src">出典：<a href="https://digital-plus.co.jp/assets/pdf/irnews/20261113/001.pdf">2026年9月期 通期 決算説明資料</a>、当社ニュース。流通粗利率はデジタル&を除く。予想・目標は当社の計画で、達成を約束するものではありません。</p>
 </div></section>
 
-<script>
-const $=id=>document.getElementById(id);
-const fyl=y=>'’'+String(y).slice(2);
-// ① 年間 売上（億円・概算）と粗利率（%、資料の表示値）
-const Y=[2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,2027];
-const SALES=[3.9,6.6,5.8,9.7,13.3,14.9,18.9,27.4,27.6,35.8,46,43.1,42.9,24.4,5.87,3.03,6.24,6.65,8.38,9.33,17.01,27.5];
-const GMR=[58,66,66,70,77,69,69,47,45,46,45,42,34,36,36,98,95,85,85,80,80,84];
-function bars(id,o){
-  const box=$(id),W=box.clientWidth,H=box.clientHeight,L=8,R=8,T=22,B=24,n=o.x.length,step=(W-L-R)/n;
-  const max=o.max||Math.max(...o.s.flat())*1.08,y=v=>T+(H-T-B)*(1-v/max),narrow=W<560;let s='';
-  if(o.shade!=null){const x0=L+step*o.shade;s+=`<rect x="${x0}" y="0" width="${W-R-x0}" height="${H-B}" fill="var(--pv)"/><text x="${x0+6}" y="14" class="v">PIVOT（2019年）以降</text>`}
-  s+=`<line x1="${L}" x2="${W-R}" y1="${H-B}" y2="${H-B}" stroke="var(--line)"/>`;
-  if(o.ref!=null)s+=`<line x1="${L}" x2="${W-R}" y1="${y(o.ref)}" y2="${y(o.ref)}" stroke="var(--sub)" stroke-dasharray="4 4"/>`;
-  const k=o.s.length,bw=Math.max(3,Math.min(40,step*0.7/k));
-  o.x.forEach((lab,i)=>{const cx=L+step*i+step/2;
-    o.s.forEach((ser,j)=>{const v=ser[i];if(v==null)return;const x=cx-bw*k/2+bw*j+(k>1?1:0),w=bw-(k>1?2:0),yy=y(v),r=Math.min(3,w/2);
-      const f=(o.f&&o.f(i,j))||o.c[j];
-      s+=`<g><title>${o.tip(i,j)}</title><rect x="${cx-step/2}" y="${T}" width="${step}" height="${H-T-B}" fill="transparent"/><path fill="${f}" d="M${x},${H-B}V${yy+r}q0,-${r} ${r},-${r}h${w-2*r}q${r},0 ${r},${r}V${H-B}Z"/></g>`});
-    if(o.lab&&o.lab(i))s+=`<text class="v" x="${cx}" y="${y(Math.max(...o.s.map(z=>z[i]||0)))-6}" text-anchor="middle">${o.lab(i)}</text>`;
-    if(!narrow||o.xs(i,1))if(o.xs(i,narrow))s+=`<text x="${cx}" y="${H-7}" text-anchor="middle">${lab}</text>`});
-  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${s}</svg>`;
-}
-function line(id,o){
-  const box=$(id),W=box.clientWidth,H=box.clientHeight,L=8,R=8,T=18,B=22,n=o.x.length,step=(W-L-R)/n;
-  const max=o.max,y=v=>T+(H-T-B)*(1-v/max),narrow=W<560;let s='';
-  if(o.shade!=null){const x0=L+step*o.shade;s+=`<rect x="${x0}" y="0" width="${W-R-x0}" height="${H-B}" fill="var(--pv)"/>`}
-  if(o.ref!=null)s+=`<line x1="${L}" x2="${W-R}" y1="${y(o.ref)}" y2="${y(o.ref)}" stroke="var(--sub)" stroke-dasharray="4 4"/>`;
-  const pts=o.v.map((v,i)=>[L+step*i+step/2,y(v)]);
-  s+=`<polyline fill="none" stroke="var(--red)" stroke-width="2" points="${pts.map(p=>p.join(',')).join(' ')}"/>`;
-  pts.forEach((p,i)=>{s+=`<g><title>${o.tip(i)}</title><circle cx="${p[0]}" cy="${p[1]}" r="8" fill="transparent"/><circle cx="${p[0]}" cy="${p[1]}" r="4" fill="${o.fc&&o.fc(i)||'var(--red)'}" stroke="var(--bg)" stroke-width="2"/></g>`;
-    if(o.lab(i,narrow))s+=`<text class="v" x="${p[0]}" y="${p[1]-9}" text-anchor="middle">${o.v[i]}${o.u}</text>`;
-    if(o.xs(i,narrow))s+=`<text x="${p[0]}" y="${H-6}" text-anchor="middle">${o.x[i]}</text>`});
-  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${s}</svg>`;
-}
-// ② 四半期流通（百万円）と年間流通粗利率
-const QX=['21/1Q','2Q','3Q','4Q','22/1Q','2Q','3Q','4Q','23/1Q','2Q','3Q','4Q','24/1Q','2Q','3Q','4Q','25/1Q','2Q','3Q','4Q','26/1Q','2Q','3Q','4Q'];
-const QV=[297,406,466,566,600,634,744,855,982,1095,1210,1307,1403,1664,2023,2187,2398,2994,3349,4249,4862,6200,9736,11515];
-const YV=[17,28,45,72,129,323,550,1000];
-const RX=['FY21','FY22','FY23','FY24','FY25','FY26','FY27予','FY28目標'],RV=[4.2,5.4,6.1,4.3,4.2,3.6,3.7,4.2];
-// ⑧ 開示（実際の日付）
-const EV=[['2026-04-24','大型案件','物価高対策の給付金においてデジタルギフト®が採用','https://contents.xj-storage.jp/xcontents/AS08876/31b010d4/f810/463b/bc51/9b8637e9109d/140120260423509676.pdf'],['2026-06-18','大型案件','北海道庁 約282万世帯・総額150億円規模の給付を支援','https://digital-plus.co.jp/news/detail.html?post_id=20260618_001'],['2026-10-08','指数採用','デジタルプラス、「東証グロース市場250指数」の構成銘柄に選定','https://digital-plus.co.jp/news/detail.html?post_id=20261008_001'],['2026-10-26','外部環境','他社ギフトサービスの不正アクセス・損失発表のあおり（当社−11.8%、日経平均＋4.0%）',''],['2026-10-29','業績修正','2026年９月期第4四半期流通速報及び事業進捗 補足説明資料','https://contents.xj-storage.jp/xcontents/AS08876/2cfa5796/6382/4d3e/9cf3/c6a52ace16f4/140120261029560173.pdf'],['2026-11-13','決算','2026年9月期通期　決算説明資料','https://contents.xj-storage.jp/xcontents/AS08876/aa1a1d52/18ae/4c15/a66c/977b62d649a5/140120261113579844.pdf']];
-// 月末終値（円）
-const HL=[['2025-10',1285,1093],['2025-11',1553,1081],['2025-12',1615,1317],['2026-01',1849,1390],['2026-02',1655,1476],['2026-03',1655,1256],['2026-04',2140,1286],['2026-05',2470,1507],['2026-06',1712,1167],['2026-07',1737,1392],['2026-08',1997,1477],['2026-09',1979,1725],['2026-10',1890,1311],['2026-11',1368,1004],['2026-12-15',1256,1141]];
-// 指数の月末値（株探 月足）。2025年9月末＝当社株価1,258円として換算
-const IX0='2025-09-30',NK=[['2025-09-30',44932.63],['2025-10-31',52411.34],['2025-11-28',50253.91],['2025-12-30',50339.48],['2026-01-30',53322.85],['2026-02-27',58850.27],['2026-03-31',51063.72],['2026-04-30',59284.92],['2026-05-29',66329.50],['2026-06-30',70062.32],['2026-07-31',64362.02],['2026-08-31',66311.93],['2026-09-30',66753.72],['2026-10-30',63290.11],['2026-11-30',60070.75],['2026-12-15',58033.11]],GR=[['2025-09-30',745.40],['2025-10-31',714.64],['2025-11-28',699.53],['2025-12-30',675.21],['2026-01-30',708.44],['2026-02-27',777.70],['2026-03-31',699.09],['2026-04-30',766.65],['2026-05-29',818.37],['2026-06-30',706.62],['2026-07-31',685.97],['2026-08-31',812.04],['2026-09-30',800.21],['2026-10-30',780.53],['2026-11-30',673.46],['2026-12-15',676.52]];
-const PX=[['2025-09',1258],['2025-10',1119],['2025-11',1463],['2025-12',1383],['2026-01',1581],['2026-02',1647],['2026-03',1260],['2026-04',2072],['2026-05',1678],['2026-06',1427],['2026-07',1510],['2026-08',1915],['2026-09',1844],['2026-10',1344],['2026-11-26',1075],['2026-11',1140],['2026-12-15',1216]];
-/*PX-DATA*/const PM=[["2014-09", 2810.0], ["2014-10", 2225.0], ["2014-11", 2699.0], ["2014-12", 2125.0], ["2015-01", 2089.0], ["2015-02", 1928.0], ["2015-03", 2127.0], ["2015-04", 2260.0], ["2015-05", 2550.0], ["2015-06", 3000.0], ["2015-07", 3290.0], ["2015-08", 1912.0], ["2015-09", 1696.0], ["2015-10", 2101.0], ["2015-11", 1830.0], ["2015-12", 2987.0], ["2016-01", 3500.0], ["2016-02", 2640.0], ["2016-03", 2600.0], ["2016-04", 2356.0], ["2016-05", 2990.0], ["2016-06", 2152.0], ["2016-07", 1911.0], ["2016-08", 1792.0], ["2016-09", 1890.0], ["2016-10", 1965.0], ["2016-11", 1742.0], ["2016-12", 1767.0], ["2017-01", 2823.0], ["2017-02", 2185.0], ["2017-03", 2071.0], ["2017-04", 1959.0], ["2017-05", 2206.0], ["2017-06", 2020.0], ["2017-07", 1836.0], ["2017-08", 1656.0], ["2017-09", 1573.0], ["2017-10", 1570.0], ["2017-11", 1316.0], ["2017-12", 1310.0], ["2018-01", 1396.0], ["2018-02", 1304.0], ["2018-03", 1307.0], ["2018-04", 1307.0], ["2018-05", 1214.0], ["2018-06", 1086.0], ["2018-07", 1070.0], ["2018-08", 1003.0], ["2018-09", 1026.0], ["2018-10", 850.0], ["2018-11", 860.0], ["2018-12", 586.0], ["2019-01", 734.0], ["2019-02", 840.0], ["2019-03", 729.0], ["2019-04", 733.0], ["2019-05", 713.0], ["2019-06", 735.0], ["2019-07", 707.0], ["2019-08", 582.0], ["2019-09", 596.0], ["2019-10", 620.0], ["2019-11", 637.0], ["2019-12", 613.0], ["2020-01", 632.0], ["2020-02", 849.0], ["2020-03", 634.0], ["2020-04", 585.0], ["2020-05", 569.0], ["2020-06", 544.0], ["2020-07", 470.0], ["2020-08", 509.0], ["2020-09", 557.0], ["2020-10", 505.0], ["2020-11", 664.0], ["2020-12", 683.0], ["2021-01", 685.0], ["2021-02", 654.0], ["2021-03", 658.0], ["2021-04", 593.0], ["2021-05", 569.0], ["2021-06", 558.0], ["2021-07", 542.0], ["2021-08", 548.0], ["2021-09", 550.0], ["2021-10", 552.0], ["2021-11", 792.0], ["2021-12", 1309.0], ["2022-01", 1001.0], ["2022-02", 791.0], ["2022-03", 1100.0], ["2022-04", 789.0], ["2022-05", 785.0], ["2022-06", 712.0], ["2022-07", 773.0], ["2022-08", 876.0], ["2022-09", 764.0], ["2022-10", 786.0], ["2022-11", 823.0], ["2022-12", 782.0], ["2023-01", 770.0], ["2023-02", 796.0], ["2023-03", 925.0], ["2023-04", 822.0], ["2023-05", 797.0], ["2023-06", 772.0], ["2023-07", 761.0], ["2023-08", 661.0], ["2023-09", 784.0], ["2023-10", 619.0], ["2023-11", 626.0], ["2023-12", 540.0], ["2024-01", 516.0], ["2024-02", 611.0], ["2024-03", 588.0], ["2024-04", 587.0], ["2024-05", 527.0], ["2024-06", 539.0], ["2024-07", 542.0], ["2024-08", 582.0], ["2024-09", 585.0], ["2024-10", 569.0], ["2024-11", 602.0], ["2024-12", 756.0], ["2025-01", 782.0], ["2025-02", 720.0], ["2025-03", 710.0], ["2025-04", 694.0], ["2025-05", 772.0], ["2025-06", 1095.0], ["2025-07", 1135.0], ["2025-08", 1535.0], ["2025-09", 1258.0], ["2025-10", 1119.0], ["2025-11", 1463.0], ["2025-12", 1383.0], ["2026-01", 1581.0], ["2026-02", 1647.0], ["2026-03", 1260.0], ["2026-04", 2072.0], ["2026-05", 1678.0], ["2026-06", 1427.0], ["2026-07", 1510.0], ["2026-08", 1915.0], ["2026-09", 1844.0], ["2026-10", 1344.0], ["2026-11", 1140.0], ["2026-12", 1296.0]];const PD=[["2025-12-22", 1451.0], ["2025-12-23", 1493.0], ["2025-12-24", 1450.0], ["2025-12-25", 1455.0], ["2025-12-26", 1450.0], ["2025-12-29", 1455.0], ["2025-12-30", 1383.0], ["2026-01-05", 1396.0], ["2026-01-06", 1411.0], ["2026-01-07", 1521.0], ["2026-01-08", 1516.0], ["2026-01-09", 1638.0], ["2026-01-13", 1580.0], ["2026-01-14", 1595.0], ["2026-01-15", 1665.0], ["2026-01-16", 1660.0], ["2026-01-19", 1687.0], ["2026-01-20", 1685.0], ["2026-01-21", 1663.0], ["2026-01-22", 1732.0], ["2026-01-23", 1817.0], ["2026-01-26", 1750.0], ["2026-01-27", 1712.0], ["2026-01-28", 1677.0], ["2026-01-29", 1677.0], ["2026-01-30", 1581.0], ["2026-02-02", 1545.0], ["2026-02-03", 1550.0], ["2026-02-04", 1506.0], ["2026-02-05", 1556.0], ["2026-02-06", 1514.0], ["2026-02-09", 1526.0], ["2026-02-10", 1584.0], ["2026-02-12", 1595.0], ["2026-02-13", 1517.0], ["2026-02-16", 1610.0], ["2026-02-17", 1523.0], ["2026-02-18", 1599.0], ["2026-02-19", 1573.0], ["2026-02-20", 1512.0], ["2026-02-24", 1480.0], ["2026-02-25", 1578.0], ["2026-02-26", 1626.0], ["2026-02-27", 1647.0], ["2026-03-02", 1638.0], ["2026-03-03", 1595.0], ["2026-03-04", 1474.0], ["2026-03-05", 1559.0], ["2026-03-06", 1579.0], ["2026-03-09", 1515.0], ["2026-03-10", 1611.0], ["2026-03-11", 1548.0], ["2026-03-12", 1502.0], ["2026-03-13", 1488.0], ["2026-03-16", 1505.0], ["2026-03-17", 1476.0], ["2026-03-18", 1496.0], ["2026-03-19", 1417.0], ["2026-03-23", 1301.0], ["2026-03-24", 1365.0], ["2026-03-25", 1418.0], ["2026-03-26", 1397.0], ["2026-03-27", 1440.0], ["2026-03-30", 1303.0], ["2026-03-31", 1260.0], ["2026-04-01", 1330.0], ["2026-04-02", 1330.0], ["2026-04-03", 1340.0], ["2026-04-06", 1335.0], ["2026-04-07", 1375.0], ["2026-04-08", 1470.0], ["2026-04-09", 1430.0], ["2026-04-10", 1442.0], ["2026-04-13", 1434.0], ["2026-04-14", 1493.0], ["2026-04-15", 1520.0], ["2026-04-16", 1557.0], ["2026-04-17", 1583.0], ["2026-04-20", 1564.0], ["2026-04-21", 1577.0], ["2026-04-22", 1541.0], ["2026-04-23", 1536.0], ["2026-04-24", 1857.0], ["2026-04-27", 1989.0], ["2026-04-28", 2061.0], ["2026-04-30", 2072.0], ["2026-05-01", 2215.0], ["2026-05-07", 2295.0], ["2026-05-08", 2420.0], ["2026-05-11", 2351.0], ["2026-05-12", 2154.0], ["2026-05-13", 2127.0], ["2026-05-14", 1980.0], ["2026-05-15", 1975.0], ["2026-05-18", 1668.0], ["2026-05-19", 1624.0], ["2026-05-20", 1543.0], ["2026-05-21", 1577.0], ["2026-05-22", 1619.0], ["2026-05-25", 1596.0], ["2026-05-26", 1638.0], ["2026-05-27", 1640.0], ["2026-05-28", 1726.0], ["2026-05-29", 1678.0], ["2026-06-01", 1678.0], ["2026-06-02", 1642.0], ["2026-06-03", 1599.0], ["2026-06-04", 1334.0], ["2026-06-05", 1370.0], ["2026-06-08", 1293.0], ["2026-06-09", 1261.0], ["2026-06-10", 1219.0], ["2026-06-11", 1213.0], ["2026-06-12", 1217.0], ["2026-06-15", 1254.0], ["2026-06-16", 1232.0], ["2026-06-17", 1303.0], ["2026-06-18", 1603.0], ["2026-06-19", 1464.0], ["2026-06-22", 1511.0], ["2026-06-23", 1487.0], ["2026-06-24", 1506.0], ["2026-06-25", 1485.0], ["2026-06-26", 1425.0], ["2026-06-29", 1419.0], ["2026-06-30", 1427.0], ["2026-07-01", 1452.0], ["2026-07-02", 1556.0], ["2026-07-03", 1645.0], ["2026-07-06", 1616.0], ["2026-07-07", 1576.0], ["2026-07-08", 1548.0], ["2026-07-09", 1590.0], ["2026-07-10", 1663.0], ["2026-07-13", 1603.0], ["2026-07-14", 1619.0], ["2026-07-15", 1715.0], ["2026-07-16", 1663.0], ["2026-07-17", 1642.0], ["2026-07-21", 1619.0], ["2026-07-22", 1611.0], ["2026-07-23", 1595.0], ["2026-07-24", 1584.0], ["2026-07-27", 1598.0], ["2026-07-28", 1536.0], ["2026-07-29", 1422.0], ["2026-07-30", 1468.0], ["2026-07-31", 1510.0], ["2026-08-03", 1496.0], ["2026-08-04", 1521.0], ["2026-08-05", 1545.0], ["2026-08-06", 1515.0], ["2026-08-07", 1511.0], ["2026-08-10", 1484.0], ["2026-08-12", 1514.0], ["2026-08-13", 1544.0], ["2026-08-14", 1523.0], ["2026-08-17", 1868.0], ["2026-08-18", 1856.0], ["2026-08-19", 1849.0], ["2026-08-20", 1870.0], ["2026-08-21", 1856.0], ["2026-08-24", 1880.0], ["2026-08-25", 1976.0], ["2026-08-26", 1912.0], ["2026-08-27", 1909.0], ["2026-08-28", 1915.0], ["2026-08-31", 1915.0], ["2026-09-01", 1910.0], ["2026-09-02", 1845.0], ["2026-09-03", 1805.0], ["2026-09-04", 1898.0], ["2026-09-07", 1865.0], ["2026-09-08", 1866.0], ["2026-09-09", 1864.0], ["2026-09-10", 1850.0], ["2026-09-11", 1774.0], ["2026-09-14", 1773.0], ["2026-09-15", 1861.0], ["2026-09-16", 1898.0], ["2026-09-17", 1914.0], ["2026-09-18", 1900.0], ["2026-09-24", 1912.0], ["2026-09-25", 1882.0], ["2026-09-28", 1851.0], ["2026-09-29", 1820.0], ["2026-09-30", 1844.0], ["2026-10-01", 1816.0], ["2026-10-02", 1791.0], ["2026-10-05", 1780.0], ["2026-10-06", 1840.0], ["2026-10-07", 1835.0], ["2026-10-08", 1773.0], ["2026-10-09", 1826.0], ["2026-10-13", 1810.0], ["2026-10-14", 1791.0], ["2026-10-15", 1730.0], ["2026-10-16", 1798.0], ["2026-10-19", 1658.0], ["2026-10-20", 1628.0], ["2026-10-21", 1693.0], ["2026-10-22", 1626.0], ["2026-10-23", 1585.0], ["2026-10-26", 1652.0], ["2026-10-27", 1421.0], ["2026-10-28", 1487.0], ["2026-10-29", 1457.0], ["2026-10-30", 1344.0], ["2026-11-02", 1313.0], ["2026-11-04", 1307.0], ["2026-11-05", 1287.0], ["2026-11-06", 1211.0], ["2026-11-09", 1230.0], ["2026-11-10", 1321.0], ["2026-11-11", 1324.0], ["2026-11-12", 1308.0], ["2026-11-13", 1280.0], ["2026-11-16", 1344.0], ["2026-11-17", 1246.0], ["2026-11-18", 1243.0], ["2026-11-19", 1230.0], ["2026-11-20", 1095.0], ["2026-11-24", 1098.0], ["2026-11-25", 1046.0], ["2026-11-26", 1075.0], ["2026-11-27", 1130.0], ["2026-11-30", 1140.0], ["2026-12-01", 1152.0], ["2026-12-02", 1156.0], ["2026-12-03", 1212.0], ["2026-12-04", 1173.0], ["2026-12-07", 1169.0], ["2026-12-08", 1202.0], ["2026-12-09", 1175.0], ["2026-12-10", 1225.0], ["2026-12-11", 1193.0], ["2026-12-14", 1229.0], ["2026-12-15", 1220.0], ["2026-12-16", 1216.0], ["2026-12-17", 1245.0], ["2026-12-18", 1232.0], ["2026-12-21", 1296.0]],ND=[["2025-12-22", 50402.39], ["2025-12-23", 50412.87], ["2025-12-24", 50344.1], ["2025-12-25", 50407.79], ["2025-12-26", 50750.39], ["2025-12-29", 50526.92], ["2025-12-30", 50339.48], ["2026-01-05", 51832.8], ["2026-01-06", 52518.08], ["2026-01-07", 51961.98], ["2026-01-08", 51117.26], ["2026-01-09", 51939.89], ["2026-01-13", 53549.16], ["2026-01-14", 54341.23], ["2026-01-15", 54110.5], ["2026-01-16", 53936.17], ["2026-01-19", 53583.57], ["2026-01-20", 52991.1], ["2026-01-21", 52774.64], ["2026-01-22", 53688.89], ["2026-01-23", 53846.87], ["2026-01-26", 52885.25], ["2026-01-27", 53333.54], ["2026-01-28", 53358.71], ["2026-01-29", 53375.6], ["2026-01-30", 53322.85], ["2026-02-02", 52655.18], ["2026-02-03", 54720.66], ["2026-02-04", 54293.36], ["2026-02-05", 53818.04], ["2026-02-06", 54253.68], ["2026-02-09", 56363.94], ["2026-02-10", 57650.54], ["2026-02-12", 57639.84], ["2026-02-13", 56941.97], ["2026-02-16", 56806.41], ["2026-02-17", 56566.49], ["2026-02-18", 57143.84], ["2026-02-19", 57467.83], ["2026-02-20", 56825.7], ["2026-02-24", 57321.09], ["2026-02-25", 58583.12], ["2026-02-26", 58753.39], ["2026-02-27", 58850.27], ["2026-03-02", 58057.24], ["2026-03-03", 56279.05], ["2026-03-04", 54245.54], ["2026-03-05", 55278.06], ["2026-03-06", 55620.84], ["2026-03-09", 52728.72], ["2026-03-10", 54248.39], ["2026-03-11", 55025.37], ["2026-03-12", 54452.96], ["2026-03-13", 53819.61], ["2026-03-16", 53751.15], ["2026-03-17", 53700.39], ["2026-03-18", 55239.4], ["2026-03-19", 53372.53], ["2026-03-23", 51515.49], ["2026-03-24", 52252.28], ["2026-03-25", 53749.62], ["2026-03-26", 53603.65], ["2026-03-27", 53373.07], ["2026-03-30", 51885.85], ["2026-03-31", 51063.72], ["2026-04-01", 53739.68], ["2026-04-02", 52463.27], ["2026-04-03", 53123.49], ["2026-04-06", 53413.68], ["2026-04-07", 53429.56], ["2026-04-08", 56308.42], ["2026-04-09", 55895.32], ["2026-04-10", 56924.11], ["2026-04-13", 56502.77], ["2026-04-14", 57877.39], ["2026-04-15", 58134.24], ["2026-04-16", 59518.34], ["2026-04-17", 58475.9], ["2026-04-20", 58824.89], ["2026-04-21", 59349.17], ["2026-04-22", 59585.86], ["2026-04-23", 59140.23], ["2026-04-24", 59716.18], ["2026-04-27", 60537.36], ["2026-04-28", 59917.46], ["2026-04-30", 59284.92], ["2026-05-01", 59513.12], ["2026-05-07", 62833.84], ["2026-05-08", 62713.65], ["2026-05-11", 62417.88], ["2026-05-12", 62742.57], ["2026-05-13", 63272.11], ["2026-05-14", 62654.05], ["2026-05-15", 61409.29], ["2026-05-18", 60815.95], ["2026-05-19", 60550.59], ["2026-05-20", 59804.41], ["2026-05-21", 61684.14], ["2026-05-22", 63339.07], ["2026-05-25", 65158.19], ["2026-05-26", 64996.09], ["2026-05-27", 64999.41], ["2026-05-28", 64693.12], ["2026-05-29", 66329.5], ["2026-06-01", 66934.33], ["2026-06-02", 66734.24], ["2026-06-03", 68402.13], ["2026-06-04", 67470.69], ["2026-06-05", 66588.12], ["2026-06-08", 64024.6], ["2026-06-09", 65416.63], ["2026-06-10", 64179.27], ["2026-06-11", 64217.27], ["2026-06-12", 66020.04], ["2026-06-15", 69317.5], ["2026-06-16", 69404.5], ["2026-06-17", 69902.25], ["2026-06-18", 71053.49], ["2026-06-19", 71250.06], ["2026-06-22", 72353.96], ["2026-06-23", 69788.38], ["2026-06-24", 69174.97], ["2026-06-25", 72366.34], ["2026-06-26", 69360.88], ["2026-06-29", 69468.11], ["2026-06-30", 70062.32], ["2026-07-01", 70474.96], ["2026-07-02", 68733.15], ["2026-07-03", 69744.07], ["2026-07-06", 69737.69], ["2026-07-07", 68256.96], ["2026-07-08", 66819.05], ["2026-07-09", 67743.85], ["2026-07-10", 68557.73], ["2026-07-13", 67242.73], ["2026-07-14", 67743.5], ["2026-07-15", 68751.51], ["2026-07-16", 66835.54], ["2026-07-17", 64141.12], ["2026-07-21", 66232.19], ["2026-07-22", 66115.6], ["2026-07-23", 66422.6], ["2026-07-24", 64611.15], ["2026-07-27", 64931.19], ["2026-07-28", 62364.92], ["2026-07-29", 61434.19], ["2026-07-30", 61867.43], ["2026-07-31", 64362.02], ["2026-08-03", 63754.9], ["2026-08-04", 63957.53], ["2026-08-05", 66300.44], ["2026-08-06", 65683.26], ["2026-08-07", 65606.71], ["2026-08-10", 66970.22], ["2026-08-12", 67524.06], ["2026-08-13", 68308.59], ["2026-08-14", 68713.8], ["2026-08-17", 69220.25], ["2026-08-18", 67460.73], ["2026-08-19", 65326.42], ["2026-08-20", 66216.79], ["2026-08-21", 66016.36], ["2026-08-24", 65528.09], ["2026-08-25", 65856.43], ["2026-08-26", 66262.16], ["2026-08-27", 66131.98], ["2026-08-28", 66405.56], ["2026-08-31", 66311.93], ["2026-09-01", 66215.34], ["2026-09-02", 64325.64], ["2026-09-03", 64214.48], ["2026-09-04", 65020.94], ["2026-09-07", 66399.84], ["2026-09-08", 65269.33], ["2026-09-09", 65142.78], ["2026-09-10", 65270.95], ["2026-09-11", 64011.34], ["2026-09-14", 63492.99], ["2026-09-15", 63484.1], ["2026-09-16", 63923.0], ["2026-09-17", 64136.25], ["2026-09-18", 65018.95], ["2026-09-24", 65513.99], ["2026-09-25", 66364.2], ["2026-09-28", 65877.62], ["2026-09-29", 65481.27], ["2026-09-30", 66753.72], ["2026-10-01", 68956.72], ["2026-10-02", 68309.46], ["2026-10-05", 69946.86], ["2026-10-06", 70683.98], ["2026-10-07", 70035.71], ["2026-10-08", 69042.11], ["2026-10-09", 69030.92], ["2026-10-13", 67777.52], ["2026-10-14", 67744.29], ["2026-10-15", 64425.95], ["2026-10-16", 65324.29], ["2026-10-19", 64916.7], ["2026-10-20", 64075.42], ["2026-10-21", 64621.24], ["2026-10-22", 62907.84], ["2026-10-23", 62693.16], ["2026-10-26", 62189.65], ["2026-10-27", 63268.37], ["2026-10-28", 63954.19], ["2026-10-29", 64659.47], ["2026-10-30", 63290.11], ["2026-11-02", 63081.86], ["2026-11-04", 62188.63], ["2026-11-05", 61077.9], ["2026-11-06", 57434.77], ["2026-11-09", 58775.5], ["2026-11-10", 60459.58], ["2026-11-11", 61248.59], ["2026-11-12", 60819.36], ["2026-11-13", 61142.35], ["2026-11-16", 59662.02], ["2026-11-17", 58860.43], ["2026-11-18", 59024.28], ["2026-11-19", 59444.21], ["2026-11-20", 56436.65], ["2026-11-24", 58644.63], ["2026-11-25", 57011.62], ["2026-11-26", 57499.16], ["2026-11-27", 58711.11], ["2026-11-30", 60070.75], ["2026-12-01", 60355.85], ["2026-12-02", 60632.73], ["2026-12-03", 61609.9], ["2026-12-04", 59944.73], ["2026-12-07", 59623.36], ["2026-12-08", 60012.33], ["2026-12-09", 59354.99], ["2026-12-10", 59814.04], ["2026-12-11", 57564.61], ["2026-12-14", 58683.56], ["2026-12-15", 58198.21], ["2026-12-16", 58033.11], ["2026-12-17", 59765.96], ["2026-12-18", 60482.35], ["2026-12-21", 61438.76]],GD=[["2025-12-22", 654.66], ["2025-12-23", 663.39], ["2025-12-24", 663.46], ["2025-12-25", 676.28], ["2025-12-26", 677.73], ["2025-12-29", 682.54], ["2025-12-30", 675.21], ["2026-01-05", 677.63], ["2026-01-06", 690.65], ["2026-01-07", 692.26], ["2026-01-08", 702.11], ["2026-01-09", 707.29], ["2026-01-13", 712.58], ["2026-01-14", 706.38], ["2026-01-15", 732.21], ["2026-01-16", 734.02], ["2026-01-19", 748.44], ["2026-01-20", 733.72], ["2026-01-21", 720.8], ["2026-01-22", 715.87], ["2026-01-23", 728.89], ["2026-01-26", 719.07], ["2026-01-27", 716.55], ["2026-01-28", 704.52], ["2026-01-29", 705.67], ["2026-01-30", 708.44], ["2026-02-02", 705.26], ["2026-02-03", 715.44], ["2026-02-04", 710.08], ["2026-02-05", 712.01], ["2026-02-06", 710.62], ["2026-02-09", 714.96], ["2026-02-10", 733.09], ["2026-02-12", 735.65], ["2026-02-13", 722.48], ["2026-02-16", 742.72], ["2026-02-17", 739.93], ["2026-02-18", 759.29], ["2026-02-19", 760.63], ["2026-02-20", 745.89], ["2026-02-24", 728.94], ["2026-02-25", 735.47], ["2026-02-26", 749.03], ["2026-02-27", 777.7], ["2026-03-02", 768.64], ["2026-03-03", 744.33], ["2026-03-04", 713.2], ["2026-03-05", 749.61], ["2026-03-06", 770.8], ["2026-03-09", 743.09], ["2026-03-10", 772.53], ["2026-03-11", 780.04], ["2026-03-12", 761.15], ["2026-03-13", 757.51], ["2026-03-16", 763.1], ["2026-03-17", 750.72], ["2026-03-18", 778.71], ["2026-03-19", 744.86], ["2026-03-23", 705.16], ["2026-03-24", 724.55], ["2026-03-25", 741.48], ["2026-03-26", 720.29], ["2026-03-27", 734.4], ["2026-03-30", 709.93], ["2026-03-31", 699.09], ["2026-04-01", 737.39], ["2026-04-02", 723.9], ["2026-04-03", 733.16], ["2026-04-06", 740.69], ["2026-04-07", 742.91], ["2026-04-08", 775.18], ["2026-04-09", 760.62], ["2026-04-10", 764.84], ["2026-04-13", 759.78], ["2026-04-14", 770.35], ["2026-04-15", 776.24], ["2026-04-16", 791.0], ["2026-04-17", 790.28], ["2026-04-20", 802.63], ["2026-04-21", 805.6], ["2026-04-22", 801.82], ["2026-04-23", 777.87], ["2026-04-24", 768.1], ["2026-04-27", 762.59], ["2026-04-28", 774.22], ["2026-04-30", 766.65], ["2026-05-01", 771.25], ["2026-05-07", 791.12], ["2026-05-08", 828.35], ["2026-05-11", 842.66], ["2026-05-12", 818.64], ["2026-05-13", 827.65], ["2026-05-14", 803.52], ["2026-05-15", 795.84], ["2026-05-18", 798.21], ["2026-05-19", 823.01], ["2026-05-20", 786.25], ["2026-05-21", 796.92], ["2026-05-22", 828.32], ["2026-05-25", 843.39], ["2026-05-26", 842.44], ["2026-05-27", 826.84], ["2026-05-28", 832.01], ["2026-05-29", 818.37], ["2026-06-01", 783.6], ["2026-06-02", 771.72], ["2026-06-03", 764.02], ["2026-06-04", 743.77], ["2026-06-05", 765.45], ["2026-06-08", 748.04], ["2026-06-09", 740.6], ["2026-06-10", 722.49], ["2026-06-11", 722.99], ["2026-06-12", 724.49], ["2026-06-15", 713.0], ["2026-06-16", 714.31], ["2026-06-17", 712.43], ["2026-06-18", 715.81], ["2026-06-19", 695.08], ["2026-06-22", 717.31], ["2026-06-23", 696.37], ["2026-06-24", 695.31], ["2026-06-25", 700.14], ["2026-06-26", 682.55], ["2026-06-29", 702.77], ["2026-06-30", 706.62], ["2026-07-01", 699.67], ["2026-07-02", 712.49], ["2026-07-03", 733.18], ["2026-07-06", 743.75], ["2026-07-07", 730.63], ["2026-07-08", 711.43], ["2026-07-09", 715.54], ["2026-07-10", 718.88], ["2026-07-13", 716.87], ["2026-07-14", 721.57], ["2026-07-15", 736.74], ["2026-07-16", 719.47], ["2026-07-17", 695.17], ["2026-07-21", 704.07], ["2026-07-22", 696.54], ["2026-07-23", 699.52], ["2026-07-24", 686.12], ["2026-07-27", 694.92], ["2026-07-28", 676.57], ["2026-07-29", 666.12], ["2026-07-30", 666.97], ["2026-07-31", 685.97], ["2026-08-03", 687.65], ["2026-08-04", 703.82], ["2026-08-05", 723.41], ["2026-08-06", 720.92], ["2026-08-07", 724.09], ["2026-08-10", 737.17], ["2026-08-12", 745.68], ["2026-08-13", 743.1], ["2026-08-14", 758.0], ["2026-08-17", 763.46], ["2026-08-18", 758.19], ["2026-08-19", 742.28], ["2026-08-20", 776.98], ["2026-08-21", 768.47], ["2026-08-24", 771.37], ["2026-08-25", 781.3], ["2026-08-26", 781.15], ["2026-08-27", 797.96], ["2026-08-28", 823.16], ["2026-08-31", 812.04], ["2026-09-01", 800.09], ["2026-09-02", 777.48], ["2026-09-03", 776.09], ["2026-09-04", 796.82], ["2026-09-07", 791.61], ["2026-09-08", 787.06], ["2026-09-09", 783.76], ["2026-09-10", 782.24], ["2026-09-11", 767.93], ["2026-09-14", 785.32], ["2026-09-15", 789.2], ["2026-09-16", 771.3], ["2026-09-17", 789.35], ["2026-09-18", 808.98], ["2026-09-24", 808.19], ["2026-09-25", 800.55], ["2026-09-28", 791.47], ["2026-09-29", 784.74], ["2026-09-30", 800.21], ["2026-10-01", 802.34], ["2026-10-02", 798.23], ["2026-10-05", 812.24], ["2026-10-06", 823.71], ["2026-10-07", 813.34], ["2026-10-08", 794.75], ["2026-10-09", 806.62], ["2026-10-13", 797.04], ["2026-10-14", 781.58], ["2026-10-15", 756.53], ["2026-10-16", 779.18], ["2026-10-19", 766.91], ["2026-10-20", 745.91], ["2026-10-21", 766.69], ["2026-10-22", 753.27], ["2026-10-23", 754.6], ["2026-10-26", 763.49], ["2026-10-27", 784.22], ["2026-10-28", 797.98], ["2026-10-29", 791.04], ["2026-10-30", 780.53], ["2026-11-02", 773.7], ["2026-11-04", 769.27], ["2026-11-05", 751.46], ["2026-11-06", 709.12], ["2026-11-09", 723.57], ["2026-11-10", 751.06], ["2026-11-11", 757.73], ["2026-11-12", 729.65], ["2026-11-13", 728.12], ["2026-11-16", 713.3], ["2026-11-17", 688.39], ["2026-11-18", 678.41], ["2026-11-19", 675.02], ["2026-11-20", 638.22], ["2026-11-24", 654.84], ["2026-11-25", 640.6], ["2026-11-26", 652.6], ["2026-11-27", 680.38], ["2026-11-30", 673.46], ["2026-12-01", 677.22], ["2026-12-02", 689.31], ["2026-12-03", 715.82], ["2026-12-04", 696.08], ["2026-12-07", 687.09], ["2026-12-08", 684.61], ["2026-12-09", 675.77], ["2026-12-10", 692.59], ["2026-12-11", 668.93], ["2026-12-14", 687.05], ["2026-12-15", 681.92], ["2026-12-16", 676.52], ["2026-12-17", 688.65], ["2026-12-18", 688.06], ["2026-12-21", 706.49]];/*END*/
-const TD=v=>{const [a,b,c]=v.split('-').map(Number);return Date.UTC(a,b-1,c||1)};
-function stockAll(){
-  const box=$('c8a'),W=box.clientWidth,H=box.clientHeight,L=8,R=8,T=22,B=24;
-  const pts=PM.map(([m,v])=>{const [a,b]=m.split('-').map(Number);return [Date.UTC(a,b,0),v]}),d0=pts[0][0],d1=pts[pts.length-1][0],x=t=>L+(W-L-R)*(t-d0)/(d1-d0);
-  const mx=4000,y=v=>T+(H-T-B)*(1-v/mx);let s=`<line x1="${L}" x2="${W-R}" y1="${H-B}" y2="${H-B}" stroke="var(--line)"/>`;
-  [1000,2000,3000].forEach(v=>{s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" stroke-dasharray="2 4"/><text x="${L}" y="${y(v)-3}">${v.toLocaleString()}</text>`});
-  [2015,2018,2021,2024].forEach(yy=>{const t=Date.UTC(yy,0,1);s+=`<text x="${x(t)}" y="${H-7}" text-anchor="middle">${yy}</text>`});
-  s+=`<polyline fill="none" stroke="var(--ink)" stroke-width="2.2" points="${pts.map(p=>x(p[0])+','+y(p[1])).join(' ')}"/>`;
-  pts.forEach(p=>{s+=`<g><title>${new Date(p[0]).toISOString().slice(0,7)}　月末終値 ${p[1].toLocaleString()}円</title><circle cx="${x(p[0])}" cy="${y(p[1])}" r="5" fill="transparent"/></g>`});
-  const hi=pts.reduce((a,b)=>b[1]>a[1]?b:a),lo=pts.reduce((a,b)=>b[1]<a[1]?b:a),la=pts[pts.length-1];
-  s+=`<text x="${x(hi[0])+6}" y="${y(hi[1])-4}" class="v">${hi[1].toLocaleString()}円（${new Date(hi[0]).toISOString().slice(0,7).replace('-','/')}）</text>`;
-  s+=`<text x="${x(lo[0])}" y="${y(lo[1])+16}" text-anchor="middle" class="v">${lo[1].toLocaleString()}円（${new Date(lo[0]).toISOString().slice(0,7).replace('-','/')}）</text>`;
-  s+=`<circle cx="${x(la[0])}" cy="${y(la[1])}" r="4" fill="var(--red)"/><text x="${x(la[0])}" y="${y(la[1])-9}" text-anchor="end" class="v rd">${la[1].toLocaleString()}円（${PD[PD.length-1][0].slice(5).replace('-','/')}）</text>`;
-  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${s}</svg>`;
-}
-function stock(){
-  stockAll();
-  const box=$('c8'),W=box.clientWidth,H=box.clientHeight,L=8,R=8,T=22,B=24,d0=TD(PD[0][0]),d1=TD(PD[PD.length-1][0])+4*864e5,x=t=>L+(W-L-R)*(t-d0)/(d1-d0);
-  const pts=PD.map(([d,v])=>[TD(d),v]),base=PD[0][1],D0=PD[0][0].slice(2).replace(/-/g,'/');
-  const mn=800,mx=2700,y=v=>T+(H-T-B)*(1-(v-mn)/(mx-mn)),at=t=>{let k=pts.findIndex(p=>p[0]>=t);if(k<0)return pts[pts.length-1][1];if(k<1)return pts[0][1];const [a,b]=[pts[k-1],pts[k]];return a[1]+(b[1]-a[1])*(t-a[0])/(b[0]-a[0])};
-  let s=`<line x1="${L}" x2="${W-R}" y1="${H-B}" y2="${H-B}" stroke="var(--line)"/>`;
-  for(let k=1;k<=12;k+=3){const dt=new Date(d0);dt.setUTCMonth(dt.getUTCMonth()+k,1);const t=dt.getTime();if(t<d1-20*864e5)s+=`<text x="${x(t)}" y="${H-7}" text-anchor="middle">${dt.getUTCFullYear()%100}/${dt.getUTCMonth()+1}</text>`}
-  const RT=[];[[ND,'#2563eb','日経平均'],[GD,'#e08a00','グロース250']].forEach(([arr,col,nm])=>{const b0=arr[0][1],q=arr.map(([d,v])=>[TD(d),base*v/b0,v]);
-    s+=`<polyline fill="none" stroke="${col}" stroke-width="1.4" stroke-dasharray="4 3" opacity=".8" points="${q.map(p=>x(p[0])+','+y(p[1])).join(' ')}"/>`;
-    q.forEach(p=>{s+=`<g><title>${new Date(p[0]).toISOString().slice(0,10)}　${nm} ${p[2].toLocaleString()}（${D0}比 ${(p[2]/b0*100-100).toFixed(1)}%）</title><circle cx="${x(p[0])}" cy="${y(p[1])}" r="5" fill="transparent"/></g>`});
-    const e=q[q.length-1],r=e[2]/b0*100-100;RT.push(`<tspan style="fill:${col}">${nm} ${r>=0?'+':''}${r.toFixed(0)}%</tspan>`)});
-  s+=`<polyline fill="none" stroke="var(--ink)" stroke-width="2.6" points="${pts.map(p=>x(p[0])+','+y(p[1])).join(' ')}"/>`;
-  pts.forEach(p=>{s+=`<g><title>${new Date(p[0]).toISOString().slice(0,10)}　終値 ${p[1].toLocaleString()}円（${D0}比 ${(p[1]/base*100-100).toFixed(1)}%）</title><circle cx="${x(p[0])}" cy="${y(p[1])}" r="4" fill="transparent"/></g>`});
-  const la=pts[pts.length-1],rr=la[1]/base*100-100;s+=`<text x="${x(la[0])-4}" y="${y(la[1])+18}" text-anchor="end" class="v">${la[1].toLocaleString()}円</text><text x="${L+18}" y="12" class="v">${D0}から：<tspan>当社 ${rr>=0?'+':''}${rr.toFixed(0)}%</tspan>　${RT.join('　')}</text>`;
-  let pcx=-99;EV.forEach((e,i)=>{const t=TD(e[0]),cx=x(t),cy=y(at(t)),ly=cx-pcx<16?cy+22:cy-12;pcx=cx;const c=(e[1]==='決算'||e[1]==='業績修正')?'var(--red)':e[1]==='外部環境'?'#2563eb':'var(--ink)';
-    const g=`<g class="dot" data-i="${i}"><title>${e[0].slice(5).replace('-','/')}　${e[1]}：${e[2]}</title><circle cx="${cx}" cy="${cy}" r="12" fill="transparent"/><circle cx="${cx}" cy="${cy}" r="6" fill="${c}" stroke="var(--bg)" stroke-width="2"/><text x="${cx}" y="${ly}" text-anchor="middle" class="v">${i+1}</text></g>`;s+=e[3]?`<a href="${e[3]}" target="_blank" rel="noopener">${g}</a>`:g});
-  s+=`<text x="${L}" y="12">円</text>`;box.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${s}</svg>`;
-}
-$('ev').innerHTML=EV.map((e,i)=>`<li><b>${i+1}</b><span>${e[4]||e[0].slice(5).replace('-','/')}</span><em class="${(e[1]==='決算'||e[1]==='業績修正')?'r':e[1]==='外部環境'?'b':''}">${e[1]}</em>${e[3]?`<a href="${e[3]}" target="_blank" rel="noopener">${e[2]}</a>`:e[2]}</li>`).join('');
-const GP=SALES.map((v,i)=>+(v*GMR[i]/100).toFixed(1));GP[10]=20.8;[2.13,2.97,5.95,5.67,7.14,7.50,13.55].forEach((v,k)=>GP[14+k]=v);GP[21]=23.0;
-const QR=[3.5,3.8,4.2,5.2,5.4,5.2,5.3,5.9,6.4,7.7,5.0,5.4,4.7,3.7,3.8,4.8,5.2,4.1,3.1,4.6,5.1,4.6,3.3,2.7];
-// 棒＋率の折れ線を1枚に重ねる（率は上側の帯に描き、値は点のラベルで示す）
-function combo(id,o){
-  const box=$(id),W=box.clientWidth,H=box.clientHeight,Lp=8,R=8,T=20,B=24,n=o.x.length,step=(W-Lp-R)/n,narrow=W<560;
-  const bmax=Math.max(...o.s.flat())*(o.bm||1.12),yb=v=>T+(H-T-B)*(1-v/bmax);
-  const rTop=T+14,rBot=T+(H-T-B)*o.band,yr=v=>rBot-(rBot-rTop)*(v-o.rmin)/(o.rmax-o.rmin);let s='';
-  if(o.shade!=null){const x0=Lp+step*o.shade;s+=`<rect x="${x0}" y="0" width="${W-R-x0}" height="${H-B}" fill="var(--pv)"/><text x="${x0+6}" y="13" class="v">PIVOT（2019年）以降</text>`}
-  s+=`<line x1="${Lp}" x2="${W-R}" y1="${H-B}" y2="${H-B}" stroke="var(--line)"/>`;
-  if(o.bref!=null)s+=`<line x1="${Lp}" x2="${W-R}" y1="${yb(o.bref)}" y2="${yb(o.bref)}" stroke="var(--red)" stroke-dasharray="3 4" opacity=".7"/>`;
-  if(o.rref!=null)s+=`<line x1="${Lp}" x2="${W-R}" y1="${yr(o.rref)}" y2="${yr(o.rref)}" stroke="var(--sub)" stroke-dasharray="4 4"/><text x="${Lp}" y="${yr(o.rref)+14}">3%</text>`;
-  const k=o.s.length,bw=Math.max(3,Math.min(34,step*0.72/k));
-  o.x.forEach((lab,i)=>{const cx=Lp+step*i+step/2;
-    o.s.forEach((ser,j)=>{const v=ser[i];const x=cx-bw*k/2+bw*j+(k>1?.5:0),w=bw-(k>1?1:0),yy=yb(v),r=Math.min(3,w/2);
-      const f=(o.f&&o.f(i,j))||o.c[j],dash=o.fc&&o.fc(i)?` stroke="var(--red)" stroke-dasharray="3 2" stroke-width="1.2"`:'';
-      s+=`<g><title>${o.tip(i,j)}</title><rect x="${cx-step/2}" y="${T}" width="${step}" height="${H-T-B}" fill="transparent"/><path fill="${f}"${dash} d="M${x},${H-B}V${yy+r}q0,-${r} ${r},-${r}h${w-2*r}q${r},0 ${r},${r}V${H-B}Z"/></g>`});
-    const bl=o.blab&&o.blab(i,narrow);if(bl)s+=`<text class="v${bl.r?' rd':''}" x="${i===n-1?cx+bw*k/2:cx}" y="${yb(Math.max(...o.s.map(z=>z[i])))-6}" text-anchor="${i===n-1?'end':'middle'}">${bl.t}</text>`;
-    if(o.xs(i,narrow))s+=`<text x="${cx}" y="${H-7}" text-anchor="middle">${lab}</text>`});
-  const pts=o.r.map((v,i)=>[Lp+step*i+step/2,yr(v)]);
-  s+=`<polyline fill="none" stroke="var(--red)" stroke-width="2" points="${pts.map(p=>p.join(',')).join(' ')}"/>`;
-  pts.forEach((p,i)=>{s+=`<g><title>${o.rtip(i)}</title><circle cx="${p[0]}" cy="${p[1]}" r="9" fill="transparent"/><circle cx="${p[0]}" cy="${p[1]}" r="${narrow?3:4}" fill="var(--bg)" stroke="var(--red)" stroke-width="2"/></g>`;
-    if(o.rlab(i,narrow))s+=`<text class="v rd" x="${p[0]}" y="${p[1]-9}" text-anchor="middle">${o.r[i].toFixed(o.dec||0)}${o.ru!=null?o.ru:'%'}</text>`});
-  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${s}</svg>`;
-}
 
-const FY=['FY20','FY21','FY22','FY23','FY24','FY25','FY26','FY27予'];
-const PL=[[587,303,624,665,838,933,1701,2750],[213,297,594,566,714,750,1355,2300],[-320,-134,7,-186,73,27,96,375]];
-function pl(){
-  const box=$('c4'),W=box.clientWidth,H=box.clientHeight,L=8,R=8,T=20,B=24,n=FY.length,step=(W-L-R)/n,mx=2900,mn=-400,y=v=>T+(H-T-B)*(mx-v)/(mx-mn),z=y(0);let s='';
-  s+=`<line x1="${L}" x2="${W-R}" y1="${z}" y2="${z}" stroke="var(--sub)"/>`;
-  const c=['var(--g1)','var(--ink)','var(--red)'],nm=['売上収益','粗利','還元前営業利益'],bw=Math.min(26,step*0.72/3);
-  FY.forEach((f,i)=>{const cx=L+step*i+step/2;PL.forEach((ser,j)=>{const v=ser[i],x=cx-bw*1.5+bw*j+.5,w=bw-1,y0=Math.min(y(v),z),h=Math.max(1,Math.abs(y(v)-z));
-    const dash=i===n-1?' stroke="var(--red)" stroke-dasharray="3 2"':'';
-    s+=`<g><title>${f}　${nm[j]}：${v.toLocaleString()}百万円</title><rect x="${x}" y="${y0}" width="${w}" height="${h}" rx="2" fill="${c[j]}"${dash}/></g>`;
-    if(j===2)s+=`<text class="v${v<0?'':' rd'}" x="${x+w/2}" y="${v<0?y(v)+13:y(v)-5}" text-anchor="middle">${v}</text>`});
-    s+=`<text x="${cx}" y="${H-7}" text-anchor="middle">${f}</text>`});
-  s+=`<text x="${L}" y="12">単位：百万円</text>`;box.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${s}</svg>`;
-}
-const EM=[30,18,22,37,31,31,39],PC=[37.6,97.1,128.8,124.1,234.8,419.0,829.0].map(v=>v/100);
-const QE=[33,39,41,37,35,32,29,31,31,30,30,31,31,34,40,39],QP=[29.7,28.0,29.5,35.3,40.0,52.0,69.7,70.5,77.0,99.8,110.9,137.0,155.6,182.3,243.4,295.3].map(v=>v/100);
-const QL=['23/1Q','2Q','3Q','4Q','24/1Q','2Q','3Q','4Q','25/1Q','2Q','3Q','4Q','26/1Q','2Q','3Q','4Q'];
-const SQ=['24/4Q','25/1Q','2Q','3Q','4Q','26/1Q','2Q','3Q','4Q'],SV=[187,200,185,199,216,260,324,346,360];
-const EYR=['FY23','FY24','FY25','FY26'],EARN=[[-167,71,27,96],[-2,-3,-3,-46],[-108,-13,-27,-37],[-278,55,-3,12]];
-function grp(id,x,S,c,nm,mx,mn,lab){
-  const box=$(id),W=box.clientWidth,H=box.clientHeight,L=8,R=8,T=20,B=24,n=x.length,step=(W-L-R)/n,y=v=>T+(H-T-B)*(mx-v)/(mx-mn),z=y(0),k=S.length,bw=Math.min(30,step*0.76/k);let s='';
-  s+=`<line x1="${L}" x2="${W-R}" y1="${z}" y2="${z}" stroke="var(--sub)"/>`;
-  x.forEach((f,i)=>{const cx=L+step*i+step/2;S.forEach((ser,j)=>{const v=ser[i],xx=cx-bw*k/2+bw*j+.5,w=bw-1,y0=Math.min(y(v),z),h=Math.max(1,Math.abs(y(v)-z));
-    s+=`<g><title>${f}　${nm[j]}：${v.toLocaleString()}百万円</title><rect x="${xx}" y="${y0}" width="${w}" height="${h}" rx="2" fill="${c[j]}"/></g>`;
-    if(lab(i,j,W<560))s+=`<text class="v${j===0&&v>0?' rd':''}" x="${xx+w/2}" y="${v<0?y(v)+13:y(v)-5}" text-anchor="middle">${v<0?'▲'+(-v):v}</text>`});
-    s+=`<text x="${cx}" y="${H-7}" text-anchor="middle">${f}</text>`});
-  s+=`<text x="${L}" y="12">単位：百万円</text>`;box.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${s}</svg>`;
-}
-function wf(id){
-  const box=$(id),W=box.clientWidth,H=box.clientHeight,L=8,R=8,T=24,B=40,narrow=W<560;
-  const st=[['還元前|営業利益',96,'t','var(--red)'],['株主還元|(3月計上)',-19,'d','var(--g2)'],['株主還元|(9月計上)',-26,'d','var(--g2)'],['減損前|営業利益',50,'t','var(--g1)'],['減損損失',-37,'d','var(--g2)'],['営業利益',12,'t','var(--ink)']];
-  const n=st.length,step=(W-L-R)/n,mx=110,y=v=>T+(H-T-B)*(1-v/mx),bw=Math.min(70,step*.6);let s='',cur=0,prev=null;
-  s+=`<line x1="${L}" x2="${W-R}" y1="${y(0)}" y2="${y(0)}" stroke="var(--line)"/>`;
-  st.forEach(([lab,v,k,c],i)=>{const cx=L+step*i+step/2;let top,bot;
-    if(k==='t'){top=v;bot=0;cur=v}else{top=cur;bot=cur+v;cur=bot}
-    if(prev!=null)s+=`<line x1="${prev}" x2="${cx-bw/2}" y1="${y(top)}" y2="${y(top)}" stroke="var(--sub)" stroke-dasharray="2 3"/>`;
-    s+=`<g><title>${lab.replace('|','')}：${v}百万円</title><rect x="${cx-bw/2}" y="${y(top)}" width="${bw}" height="${Math.max(1,y(bot)-y(top))}" rx="2" fill="${c}"/></g>`;
-    s+=`<text class="v${i===0?' rd':''}" x="${cx}" y="${y(top)-6}" text-anchor="middle">${v<0?'▲'+(-v):v}</text>`;
-    lab.split('|').forEach((t,j)=>s+=`<text x="${cx}" y="${H-B+16+j*14}" text-anchor="middle"${narrow?' style="font-size:10px"':''}>${t}</text>`);
-    prev=cx+bw/2});
-  s+=`<text x="${L}" y="12">単位：百万円</text>`;box.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${s}</svg>`;
-}
-function fut(id){
-  const box=$(id),W=box.clientWidth,H=box.clientHeight,L=8,R=8,T=44,B=44,narrow=W<640;
-  const X=['FY20','FY21','FY22','FY23','FY24','FY25','FY26','FY27','FY28'],SUB=['実績','実績','実績','実績','実績','実績','実績','予想','目標'],GMV=[11,17,28,45,72,129,323,550,1000],GL=['11億','17億','28億','45億','72億','129億','323億','550億〜','1,000億〜'],GP=[45,74,154,278,310,543,1165,2100,4200],OP=[-320,-134,7,-186,73,27,96,375,2500],OPL=['▲320','▲134','7','▲186','73','27','96','375','1,200〜2,500'];
-  const n=X.length,step=(W-L-R)/n,mx=4700,mn=-450,z=T+(H-T-B)*mx/(mx-mn),ym=v=>z-(H-T-B)*v/(mx-mn),yg=v=>T+(z-T)*(1-v/1080);let s='';
-  const bgw=step*.84,bw=Math.min(30,step*.27),fs=narrow?' style="font-size:9.5px"':'';
-  X.forEach((f,i)=>{const cx=L+step*i+step/2,fu=i>=7,dash=fu?' stroke="var(--red)" stroke-dasharray="3 2"':'';
-    s+=`<g><title>${f}${SUB[i]}　流通総額 ${GL[i]}円</title><rect x="${cx-bgw/2}" y="${yg(GMV[i])}" width="${bgw}" height="${z-yg(GMV[i])}" rx="3" fill="var(--soft)" stroke="var(--line)"/></g>`;
-    s+=`<g><title>${f}　流通粗利 ${GP[i].toLocaleString()}百万円</title><rect x="${cx-bw-1}" y="${ym(GP[i])}" width="${bw}" height="${z-ym(GP[i])}" rx="2" fill="var(--ink)"${dash}/></g>`;
-    s+=`<text x="${cx-bw/2-1}" y="${ym(GP[i])-5}" text-anchor="middle" class="v"${fs}>${i===8?'約':''}${GP[i].toLocaleString()}</text>`;
-    if(i===8){s+=`<g><title>FY28目標　還元前営業利益 1,200〜2,500百万円</title><rect x="${cx+1}" y="${ym(2500)}" width="${bw}" height="${ym(1200)-ym(2500)}" rx="2" fill="var(--red2)"/><rect x="${cx+1}" y="${ym(1200)}" width="${bw}" height="${z-ym(1200)}" fill="var(--red)"/></g>`}
-    else{const v=OP[i],y0=Math.min(ym(v),z),h=Math.max(1,Math.abs(ym(v)-z));s+=`<g><title>${f}　還元前営業利益 ${OPL[i]}百万円</title><rect x="${cx+1}" y="${y0}" width="${bw}" height="${h}" rx="2" fill="var(--red)"${dash}/></g>`}
-    const v=OP[i];s+=`<text x="${cx+bw/2+1}" y="${v<0?ym(v)+12:ym(i===8?2500:v)-5}" text-anchor="middle" class="v rd"${fs}>${OPL[i]}</text>`;
-    s+=`<text x="${cx}" y="${H-B+16}" text-anchor="middle"${fs}>${f}${fu?' '+SUB[i]:''}</text><text x="${cx}" y="${H-B+32}" text-anchor="middle" class="v"${i===8?' style="fill:var(--red)'+(narrow?';font-size:9.5px':'')+'"':fs}>${GL[i]}</text>`});
-  {const xd=L+step*7,xe=L+step*8;s=`<rect x="${xd}" y="${T-6}" width="${xe-xd}" height="${z-T+6}" fill="var(--red2s)"/><line x1="${xd}" x2="${xd}" y1="${T-10}" y2="${H-B+36}" stroke="var(--red)" stroke-width="1.5" stroke-dasharray="4 3"/>${narrow?'':`<text x="${xd-6}" y="${T+4}" text-anchor="end" class="v" style="fill:var(--sub)">← 実績</text>`}<text x="${(xd+xe)/2}" y="${T-12}" text-anchor="middle" class="v rd">今ここ</text><text x="${(xd+xe)/2}" y="${T+2}" text-anchor="middle" class="v" style="fill:var(--red);font-size:10.5px">2026年12月・1Q</text>`+s}
-  s+=`<line x1="${L}" x2="${W-R}" y1="${z}" y2="${z}" stroke="var(--sub)"/><text x="${L}" y="12">棒の数字：百万円／下段：流通総額</text>`;box.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${s}</svg>`;
-}
 
-// ③ 1UP資料P19：四半期売上（フィンテック／デジマ）と営業利益（還元前・株主還元・減損）
-const Q20=['1Q','2Q','3Q','4Q','1Q','2Q','3Q','4Q','1Q','2Q','3Q','4Q','1Q','2Q','3Q','4Q','1Q','2Q','3Q','4Q'],QYR=['2022','2023','2024','2025','2026'];
-const QT=[143,161,157,161,95,194,187,187,203,205,210,219,238,228,186,279,332,397,455,514];
-const QF=[43,39,46,58,71,88,111,121,126,145,153,178,182,181,178,279,332,397,455,514];
-const OPB=[5,13,-13,-2,-61,-38,-41,-32,11,27,17,-4,8,9,-43,51,24,-2,122,31];
-const OPS=[0,0,0,0,0,0,0,-4,0,0,0,-3,0,0,0,-3,0,-19,0,-26];
-const OPI=[0,0,0,0,0,0,0,-86,0,0,0,-13,0,-17,0,-10,0,-80,0,-37];
-const PH=[[4,'GAFAメディアから|デジマ事業へ転換'],[7,'流通総額拡大|フォーカス'],[15,'フィンテック|完全フォーカス']];
-const neg=v=>v<0?'▲'+(-v):String(v);
-function qaxis(s,L,step,H,B){Q20.forEach((q,i)=>{const cx=L+step*i+step/2;s.v+=`<text x="${cx}" y="${H-B+14}" text-anchor="middle" style="font-size:${step<22?9:11}px">${step<16&&i%2?'':q}</text>`});
-  QYR.forEach((y,k)=>{s.v+=`<text x="${L+step*(k*4+2)}" y="${H-B+30}" text-anchor="middle" class="v">${y}</text>`})}
-function phase(s,L,step,T,yb,lab){PH.forEach(([k,t])=>{const x=L+step*k;s.v+=`<line x1="${x}" x2="${x}" y1="${T}" y2="${yb}" stroke="var(--sub)" stroke-dasharray="3 3" opacity=".7"/>`;
-  if(lab)t.split('|').forEach((u,j)=>s.v+=`<text x="${x+(k===4?-4:4)}" y="${lab+j*13}" text-anchor="${k===4?'end':'start'}" style="font-size:10.5px;font-weight:700;fill:var(--ink)">${u}</text>`)})}
-function segQ(id){
-  const box=$(id),W=box.clientWidth,H=box.clientHeight,L=4,R=4,T=22,B=36,n=20,step=(W-L-R)/n,narrow=W<480,y=v=>T+(H-T-B)*(1-v/560),z=H-B,bw=step*.68;const s={v:''};
-  phase(s,L,step,T,z,narrow?0:T+4);
-  QT.forEach((t,i)=>{const cx=L+step*i+step/2,f=QF[i],last=i===n-1;
-    s.v+=`<g><title>${QYR[i>>2]} ${Q20[i]}　売上 ${t}百万円（フィンテック 約${f}／デジマ 約${t-f}）</title><rect x="${cx-step/2}" y="${T}" width="${step}" height="${z-T}" fill="transparent"/>`;
-    s.v+=`<rect x="${cx-bw/2}" y="${y(f)}" width="${bw}" height="${z-y(f)}" fill="${last?'#c00000':'#f28b93'}"/>`;
-    if(t>f)s.v+=`<rect x="${cx-bw/2}" y="${y(t)}" width="${bw}" height="${y(f)-y(t)}" fill="#a6a6a6"/>`;
-    s.v+='</g>';
-    if(!narrow||i%4===3||i===4||last)s.v+=`<text class="v${last?' rd':''}" x="${cx}" y="${y(t)-4}" text-anchor="middle" style="font-size:${last?13:(step<30?9.5:11)}px">${t}</text>`});
-  s.v+=`<line x1="${L}" x2="${W-R}" y1="${z}" y2="${z}" stroke="var(--line)"/>`;qaxis(s,L,step,H,B);
-  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${s.v}</svg>`;
-}
-function hatch(id){return `<defs><pattern id="${id}" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="var(--bg)"/><line x1="0" y1="0" x2="0" y2="5" stroke="#b5b5b5" stroke-width="2"/></pattern></defs>`}
-function opQ(id){
-  const box=$(id),W=box.clientWidth,H=box.clientHeight,L=4,R=4,T=22,B=36,n=20,step=(W-L-R)/n,narrow=W<480,mx=135,mn=-150,y=v=>T+(H-T-B)*(mx-v)/(mx-mn),z0=y(0),bw=step*.68;const s={v:hatch(id+'h')};
-  phase(s,L,step,T,H-B,0);
-  s.v+=`<line x1="${L}" x2="${W-R}" y1="${z0}" y2="${z0}" stroke="var(--sub)"/>`;
-  OPB.forEach((b,i)=>{const cx=L+step*i+step/2,last=i===n-1,x=cx-bw/2;let base=Math.min(b,0);
-    const op=b+OPS[i]+OPI[i];
-    s.v+=`<g><title>${QYR[i>>2]} ${Q20[i]}　還元前営業利益 ${neg(b)}${OPS[i]?'／株主還元 '+neg(OPS[i]):''}${OPI[i]?'／減損 '+neg(OPI[i]):''}／営業利益 ${neg(op)}（百万円）</title><rect x="${cx-step/2}" y="${T}" width="${step}" height="${H-B-T}" fill="transparent"/>`;
-    s.v+=`<rect x="${x}" y="${Math.min(y(b),z0)}" width="${bw}" height="${Math.max(1,Math.abs(y(b)-z0))}" fill="${last?'#c00000':'#f28b93'}"/>`;
-    if(OPS[i]){s.v+=`<rect x="${x}" y="${y(base)}" width="${bw}" height="${y(base+OPS[i])-y(base)}" fill="#6e7f91"/>`;base+=OPS[i]}
-    if(OPI[i]){s.v+=`<rect x="${x}" y="${y(base)}" width="${bw}" height="${y(base+OPI[i])-y(base)}" fill="url(#${id}h)" stroke="#bdbdbd" stroke-width=".6"/>`;base+=OPI[i]}
-    s.v+='</g>';
-    const fs=step<30?9.5:11;
-    if(!narrow||Math.abs(b)>=43||last){s.v+=`<text class="v${last?' rd':''}" x="${cx}" y="${b>=0?y(b)-4:y(b)+12}" text-anchor="middle" style="font-size:${fs}px">${neg(b)}</text>`}
-    if(OPI[i]&&(!narrow||OPI[i]<=-37))s.v+=`<text x="${last?cx+bw/2:cx}" y="${y(base)+12}" text-anchor="${last?'end':'middle'}" style="font-size:${fs}px">減損${neg(OPI[i])}</text>`;
-  });
-  qaxis(s,L,step,H,B);
-  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${s.v}</svg>`;
-}
-// ⑤ 1UP資料P30：販管費の四半期推移分析
-const SGN=['人件費','採用費','開発費','販売促進費','その他','株主優待引当金','減損損失'],SGCOL=['#c00000','#f9c9cf','#f28b93','#d64550','#a6a6a6','#6e7f91','#231f20'];
-const SGD=[[68,74,69,56,70,74,82,92,95],[0,0,0,0,0,2,11,11,8],[0,0,0,0,0,24,31,22,17],[24,19,21,23,23,35,58,114,97],[95,107,95,120,120,125,123,107,119],[0,0,0,0,3,0,19,0,26],[13,0,0,0,10,0,0,0,37]];
-const SGT=[187,200,185,199,216,260,324,346,360],SGR=[85,84,81,106,77,78,81,76,70];
-const SGX=[['2024','4Q'],['2025','1Q'],['2025','2Q'],['2025','3Q'],['2025','4Q'],['2026','1Q'],['2026','2Q'],['2026','3Q'],['2026','4Q']];
-function sgaQ(id){
-  const box=$(id),W=box.clientWidth,H=box.clientHeight,L=4,R=4,T=20,B=36,n=9,step=(W-L-R)/n,narrow=W<480,top=T+(H-T-B)*.26,y=v=>top+(H-B-top)*(1-v/420),z=H-B,bw=step*.62;let s='';
-  const yr=v=>T+18+(top-T-30)*(1-(v-60)/(110-60));
-  SGT.forEach((t,i)=>{const cx=L+step*i+step/2,x=cx-bw/2;let acc=0;
-    s+=`<g><title>${SGX[i].join(' ')}　販管費 ${t}百万円（${SGN.map((nm,k)=>SGD[k][i]?nm+' '+SGD[k][i]:'').filter(Boolean).join('・')}）</title><rect x="${cx-step/2}" y="${T}" width="${step}" height="${z-T}" fill="transparent"/>`;
-    SGD.forEach((ser,k)=>{const v=ser[i];if(!v)return;s+=`<rect x="${x}" y="${y(acc+v)}" width="${bw}" height="${y(acc)-y(acc+v)}" fill="${SGCOL[k]}" stroke="var(--bg)" stroke-width=".8"/>`;
-      if(v>=17&&!(narrow&&v<30))s+=`<text x="${cx}" y="${(y(acc)+y(acc+v))/2+4}" text-anchor="middle" style="font-size:${narrow?9.5:11}px;font-weight:700;fill:${k===4||k===1||k===2?'#1c1c20':'#fff'}">${v}</text>`;
-      acc+=v});
-    s+='</g>';
-    s+=`<text class="v" x="${cx}" y="${y(acc)-5}" text-anchor="middle" style="font-size:${narrow?11:14}px;${i===8?'fill:var(--red)':''}">${t}</text>`;
-    s+=`<text x="${cx}" y="${z+14}" text-anchor="middle" style="font-size:11px${i===8?';fill:var(--red);font-weight:700':''}">${SGX[i][0]}</text><text x="${cx}" y="${z+28}" text-anchor="middle" style="font-size:11px${i===8?';fill:var(--red);font-weight:700':''}">${SGX[i][1]}</text>`});
-  const pts=SGR.map((v,i)=>[L+step*i+step/2,yr(v)]);
-  s+=`<polyline fill="none" stroke="var(--red)" stroke-width="2" points="${pts.map(p=>p.join(',')).join(' ')}"/>`;
-  pts.forEach((p,i)=>{s+=`<g><title>${SGX[i].join(' ')}　販管費率 ${SGR[i]}%</title><circle cx="${p[0]}" cy="${p[1]}" r="4" fill="var(--bg)" stroke="var(--red)" stroke-width="2"/></g><text class="v rd" x="${p[0]}" y="${p[1]-8}" text-anchor="middle" style="font-size:${narrow?10:12}px">${SGR[i]}%</text>`});
-  s+=`<line x1="${L}" x2="${W-R}" y1="${z}" y2="${z}" stroke="var(--line)"/>`;
-  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${s}</svg>`;
-}
-function sgaKey(){
-  const pct=['26.2','2.2','4.7','26.8','32.9','7.2',null];
-  $('sgak').innerHTML=`<p style="margin:0 0 4px;font-weight:700;font-size:15px;text-align:center">2026.4Q 販管費内訳</p><p style="margin:0 0 8px;text-align:center;font-size:13px;color:var(--sub)">販管費の約<b style="color:var(--red);font-size:20px">60%</b>を人材・システムと販促へ</p><table>`+
-    [6,5,4,3,2,1,0].map(k=>`<tr${k===6?' style="border-bottom:2px solid var(--line)"':''}><td><i style="background:${SGCOL[k]}"></i>${SGN[k]}</td><td>${SGD[k][8]}${pct[k]?'（'+pct[k]+'%）':'（販管費外）'}</td></tr>`).join('')+'</table>';
-}
-function all(){
-
-  fut('c9');
-  sgaQ('c5s');sgaKey();segQ('c3a');opQ('c3b');
-
-  combo('c6',{x:FY.slice(0,7),s:[EM],c:['var(--g1)'],band:.55,bm:2.3,rmin:0,rmax:9,r:PC,dec:1,ru:'億円',tip:i=>`${FY[i]}　期末社員数 ${EM[i]}人`,rtip:i=>`${FY[i]}　1人当たり流通総額 ${PC[i].toFixed(2)}億円`,rlab:(i,n)=>true,blab:(i,n)=>({t:EM[i]+(n?'':'人')}),xs:()=>true});
-  combo('c6q',{x:QL,s:[QE],c:['var(--g1)'],band:.55,bm:2.3,rmin:0,rmax:3.2,r:QP,dec:2,ru:'億円',tip:i=>`${QL[i]}　期末社員数 ${QE[i]}人`,rtip:i=>`${QL[i]}　1人当たり流通総額 ${QP[i].toFixed(2)}億円`,rlab:(i,n)=>i%3===0||i===15,blab:(i,n)=>i%4===3?{t:QE[i]+'人'}:null,xs:(i,n)=>QL[i].includes('/')});
-
-  combo('c0',{x:Y.map(fyl),s:[SALES,GP],c:['var(--g1)','var(--ink)'],shade:13,band:.42,rmin:20,rmax:100,r:GMR,bref:20.8,
-    f:(i,j)=>i===Y.length-1&&j===1?'var(--red)':null,fc:i=>i===Y.length-1,
-    tip:(i,j)=>`${Y[i]}年9月期${i===Y.length-1?'（予想）':''}　${j?'粗利額':'売上収益'}：約${j?GP[i]:SALES[i]}億円${i>=14||j&&i===10?'':'（概算）'}`,
-    rtip:i=>`${Y[i]}年9月期　粗利率 ${GMR[i]}%`,
-    rlab:(i,n)=>n?[0,10,12,15,21].includes(i):true,
-    blab:(i,n)=>i===10?{t:'粗利20.8億'}:i===21?{t:n?'最高23.0億':'過去最高 粗利23.0億（予）',r:1}:null,
-    xs:(i,n)=>!n||i%3===0||i===Y.length-1});
-  combo('c2y',{x:['FY21','FY22','FY23','FY24','FY25','FY26'],s:[YV.slice(0,6)],c:['var(--ink)'],band:.45,rmin:2,rmax:8,r:RV.slice(0,6),rref:3,dec:1,bm:2.1,
-    f:(i)=>i===5?'var(--red)':null,
-    tip:i=>`${RX[i]}　流通総額 ${YV[i].toLocaleString()}億円${i>5?(i===6?'〜（予想）':'〜（目標）'):''}`,
-    rtip:i=>`${RX[i]}　流通粗利率 ${RV[i]}%`,
-    rlab:(i,n)=>true,
-    blab:(i,n)=>({t:YV[i].toLocaleString()+(i>5?'〜':''),r:i===5?1:0}),
-    xs:(i,n)=>true});
-  combo('c2',{x:QX,s:[QV],c:['var(--ink)'],band:.45,bm:2.1,rmin:2,rmax:8,r:QR,rref:3,dec:1,
-    f:(i)=>i===QV.length-1?'var(--red)':null,
-    tip:i=>`${QX[i].includes('/')?'20'+QX[i]:QX[i]}　流通総額 ${QV[i].toLocaleString()}百万円`,
-    rtip:i=>`${QX[i]}　流通粗利率 ${QR[i]}%`,
-    rlab:(i,n)=>n?[0,9,18,23].includes(i):true,
-    blab:(i,n)=>i===QV.length-1?{t:'11,515',r:1}:(!n&&i%4===3&&i>11)?{t:QV[i].toLocaleString()}:null,
-    xs:(i,n)=>QX[i].includes('/')&&(!n||i%8===0)});
-  stock();
-}
-all();addEventListener('resize',all);
-</script>
-<script>(()=>{const ls=[...document.querySelectorAll('.pnav a')],hs=ls.map(a=>document.querySelector(a.getAttribute('href')));const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){const i=hs.indexOf(e.target);ls.forEach((a,k)=>a.classList.toggle('on',k===i));ls[i].scrollIntoView({block:'nearest',inline:'nearest'})}})},{rootMargin:'-60px 0px -70% 0px'});hs.forEach(h=>h&&io.observe(h))})();</script>
+<script src="kpi.js"></script>
 </body></html>
