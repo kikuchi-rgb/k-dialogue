@@ -228,3 +228,4 @@ a.dbox:hover{filter:brightness(.97)}a.dbox:hover .dgo{color:var(--ink)}
 .ylink a:hover{opacity:.85}
 @media(max-width:700px){.ylink a{display:flex;justify-content:center}}
 @media(max-width:700px){.ylink a{font-size:13px;padding:10px 12px}}
+.ylink a{gap:0}.ylink a>span[aria-hidden]{margin-left:8px}
