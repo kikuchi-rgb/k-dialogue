@@ -253,3 +253,11 @@ a.dbox:hover{filter:brightness(.97)}a.dbox:hover .dgo{color:var(--ink)}
 .ptgt-src a{color:inherit}
 @media(max-width:700px){.ptgt{padding:14px 14px 10px}.ptgt-h span{font-size:14px}.ptgt-h strong{font-size:22px}.ptgt-bar em{font-size:11px}.ptgt-bar em small{display:block;text-align:center}.ptgt-bar{margin-top:52px}}
 .ptgt-h strong{white-space:nowrap}@media(max-width:700px){.ptgt-h{gap:6px 10px}.ptgt-h span{font-size:13.5px}}
+/* ページ間の案内（株価・株主還元 ⇄ 経営指標） */
+.xlink{display:flex;align-items:center;gap:6px 14px;flex-wrap:wrap;margin:0 0 8px;padding:14px 20px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);text-decoration:none}
+.xlink b{font-size:15px}
+.xlink span{font-size:13px;color:var(--sub)}
+.xlink i{margin-left:auto;font-style:normal;font-size:18px;color:var(--sub)}
+.xlink:hover{border-color:var(--ink)}
+.kpi+.xlink{margin-top:52px}
+@media(max-width:700px){.xlink{padding:12px 14px}.xlink b{font-size:14px}.xlink span{font-size:12px}}
