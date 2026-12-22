@@ -206,3 +206,7 @@ a.dbox:hover{filter:brightness(.97)}a.dbox:hover .dgo{color:var(--ink)}
 .dpill .dgo{display:inline-flex!important;margin:0 0 0 6px!important;vertical-align:-5px}
 .dpill .dgo.dsp{display:none!important}
 @media(max-width:900px){.dpill .dgo.dsp{display:inline-flex!important}.dpill .dgo.dpc{display:none!important}}
+/* グラフごとの間隔を広げる */
+.kpi{padding-top:40px;margin-top:52px}
+.kpi.first{margin-top:10px;padding-top:26px}
+@media(max-width:700px){.kpi{padding-top:30px;margin-top:40px}.kpi.first{margin-top:8px;padding-top:20px}}
