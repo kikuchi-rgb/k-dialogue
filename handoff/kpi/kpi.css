@@ -210,3 +210,16 @@ a.dbox:hover{filter:brightness(.97)}a.dbox:hover .dgo{color:var(--ink)}
 .kpi{padding-top:40px;margin-top:52px}
 .kpi.first{margin-top:10px;padding-top:26px}
 @media(max-width:700px){.kpi{padding-top:30px;margin-top:40px}.kpi.first{margin-top:8px;padding-top:20px}}
+.tiles .tile b .yv{display:inline;font-size:inherit;line-height:inherit;color:inherit}
+/* 収益の構造は背景色付きの大見出しで区切る */
+.kpi.drvsec{border-top:0;background:light-dark(#f7f4ef,#1b1b20);border-radius:14px;padding:0 28px 30px;margin-top:52px;overflow:hidden}
+.kpi.drvsec h3{margin:0 -28px 14px;padding:16px 28px;background:var(--ink);color:var(--bg);font-size:22px}
+.kpi.drvsec .why{margin-bottom:14px}
+.kpi.drvsec .dside{background:var(--bg)}
+.kpi.drvsec .dbox.k3,.kpi.drvsec .dflow>.dbox.k3{background:var(--bg)}
+.kpi.drvsec .dpill,.kpi.drvsec .dsg{background:none}
+.kpi.drvsec+.kpi{border-top:0}
+@media(max-width:700px){.kpi.drvsec{padding:0 14px 20px;margin-top:40px;border-radius:12px}.kpi.drvsec h3{margin:0 -14px 12px;padding:14px;font-size:19px}}
+.kpi.drvsec .drv3{--c3b:var(--bg)}
+@media(max-width:700px){.kpi.drvsec{padding:0 8px 14px}.kpi.drvsec h3{margin:0 -8px 12px;padding:14px 12px}.kpi.drvsec .why{padding:0 4px}.kpi.drvsec .dnest{padding:0 6px 6px}.kpi.drvsec .dpair{grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr)}.kpi.drvsec .dpair .dbox{padding:30px 6px 10px}.kpi.drvsec .dpair .dbox small{font-size:11px}.kpi.drvsec .dflow>.dbox{padding-left:14px;padding-right:36px;grid-template-columns:7em minmax(0,1fr)}}
+@media(max-width:700px){.kpi.drvsec .dflow>.dbox{grid-template-columns:7.8em minmax(0,1fr)}}
