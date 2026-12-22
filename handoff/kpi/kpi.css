@@ -229,3 +229,5 @@ a.dbox:hover{filter:brightness(.97)}a.dbox:hover .dgo{color:var(--ink)}
 @media(max-width:700px){.ylink a{display:flex;justify-content:center}}
 @media(max-width:700px){.ylink a{font-size:13px;padding:10px 12px}}
 .ylink a{gap:0}.ylink a>span[aria-hidden]{margin-left:8px}
+.ylink a{background:var(--bg);color:var(--ink);border:1px solid var(--line);font-weight:500;font-size:13px;padding:7px 14px}.ylink a>span[aria-hidden]{color:var(--sub)}
+@media(max-width:700px){.ylink a{display:inline-flex;padding:7px 12px}}
