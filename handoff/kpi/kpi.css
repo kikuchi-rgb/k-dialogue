@@ -120,3 +120,89 @@ a.dbox:hover{filter:brightness(.97)}a.dbox:hover .dgo{color:var(--ink)}
 @media(max-width:900px){.drv3{grid-template-columns:minmax(0,1fr)}.dside{margin-top:16px}}
 .dgo{top:10px;transform:none;width:20px;height:20px;font-size:14px}
 .dbox{padding:12px 30px}
+.tile b .yv{font-size:inherit;color:inherit;display:inline}
+.ybase{display:flex;flex-wrap:wrap;gap:8px 12px;margin:0 0 12px}
+.ybase>div{display:flex;align-items:baseline;gap:8px;border:1px solid var(--line);border-radius:8px;padding:7px 12px;background:var(--bg);font-size:13.5px}
+.ybase dt{font-size:12px;font-weight:700;color:var(--bg);background:var(--ink);border-radius:4px;padding:1px 7px}
+.ybase dd{margin:0;color:var(--ink)}
+.ybase dd small{color:var(--sub);font-size:12px;margin-left:4px}
+@media(max-width:700px){.ybase>div{width:100%;box-sizing:border-box;flex-wrap:wrap}.ybase dd small{display:block;margin:2px 0 0}}
+.drv3,.kpi{--fl:light-dark(#6f6c68,#a9a6a0)}
+.tile b{white-space:nowrap}
+/* リンク印：「グラフ↓」 */
+.dgo{top:8px;right:8px;width:auto;height:auto;border-radius:999px;border:1px solid currentColor;padding:1px 7px 1px 8px;font-size:11px;font-weight:700;line-height:1.5;color:var(--sub);background:var(--bg);gap:1px}
+.dgo i{font-style:normal}
+.dbox.k1 .dgo,.dbox.k2 .dgo{color:var(--red)}
+.dbox{padding:12px 64px}
+@media(max-width:900px){
+ .dside{order:-1;margin:0 0 14px}
+ .drv3{display:flex!important;flex-direction:column}
+ .dpair{grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr)}
+ .dpair .dbox{padding:30px 8px 10px}
+ .dpair .dbox b{font-size:15px}
+ .dpair .dbox small{font-size:11.5px}
+ .dpair .dbox small br{display:none}
+ .dcirc{margin:auto;width:26px;height:26px;font-size:14px}
+ .dbox{padding:12px 62px}
+}
+/* 流通粗利の中に 流通総額×流通粗利率 */
+.dbox{padding:14px 16px}
+.dpair .dbox{padding:30px 12px 12px}
+.dnest{border:1px solid var(--c2l);background:var(--c2b);border-radius:12px;padding:0 12px 12px}
+.dhead{position:relative;display:block;text-align:center;padding:14px 16px 4px;color:var(--ink);text-decoration:none}
+.dhead b{display:block;font-size:17px;font-weight:900;color:var(--red)}
+.dhead small{display:block;font-size:13px;color:var(--sub);margin-top:2px}
+.dhead .dgo{color:var(--red);right:0}
+.deq{margin:4px 0 10px;text-align:center;font-size:13px;font-weight:700;color:var(--red)}
+.dnest .dpair .dbox{background:var(--bg)}
+.dnest .dpair .dbox.k1{background:var(--c1b)}
+@media(max-width:900px){.dbox{padding:14px 16px}.dpair .dbox{padding:30px 8px 10px}.dnest{padding:0 8px 8px}}
+.dpill.dlink{color:var(--ink);text-decoration:none}
+.dpill .dgo{position:static;display:inline-flex;vertical-align:1px;margin-left:6px;color:var(--sub)}
+.dpair .dbox small br{display:inline}
+@media(max-width:900px){.dpill .dgo{display:flex;width:max-content;margin:3px auto 0}}
+.dconn .dgo i{width:auto;height:auto;background:none;display:inline}
+.dnest .dpair .dbox{background:var(--c1b)}
+.dcirc,.dnest .dcirc{border:0;background:none;width:auto;height:auto;font-size:30px;font-weight:900;color:var(--red);line-height:1}
+@media(max-width:900px){.dnest .dcirc{font-size:24px}}
+/* リンク印：棒グラフ（丸・塗り） */
+.dgo{position:absolute;top:8px;right:8px;width:24px;height:24px;padding:0;border:0;border-radius:50%;background:var(--g2);display:flex;align-items:center;justify-content:center}
+.dgo svg{fill:#fff;display:block}
+.dbox.k1 .dgo,.dbox.k2 .dgo,.dhead .dgo{background:var(--red)}
+.dhead .dgo{right:0}
+.dpill .dgo,.dop .dgo{position:static;display:inline-flex;vertical-align:-6px;margin:0 0 0 6px;width:22px;height:22px}
+.dgo.dgi{position:static;display:inline-flex;vertical-align:-6px;margin:0 3px;width:20px;height:20px}
+.why .dgo.dgi{background:var(--red)}
+@media(max-width:900px){.dpill .dgo{display:flex;margin:4px auto 0}}
+.dsg{display:inline-block;font-size:26px;font-weight:900;color:var(--red);line-height:1;vertical-align:-4px;margin-right:6px}
+@media(max-width:900px){.dsg{font-size:22px}}
+.dsg,.dcirc,.dnest .dcirc{color:var(--ink)}
+/* 全社粗利・還元前営業利益・営業利益は1行で */
+.dflow>.dbox{padding:12px 44px}
+.dflow>.dbox b{display:inline;vertical-align:baseline}
+.dflow>.dbox small{display:inline;margin:0 0 0 12px}
+@media(max-width:700px){.dflow>.dbox{padding:12px 38px}.dflow>.dbox small{margin-left:8px}}
+@media(max-width:700px){.pconly{display:none}}
+/* 頭をそろえる */
+.dflow>.dbox{display:grid;grid-template-columns:8.5em minmax(0,1fr);align-items:baseline;text-align:left;padding:12px 44px 12px 24px}
+.dflow>.dbox b{display:block}
+.dflow>.dbox small{display:block;margin:0}
+@media(max-width:700px){.dflow>.dbox{grid-template-columns:7.6em minmax(0,1fr);padding:12px 38px 12px 14px}}
+.dflow>.dbox{padding-left:18%}
+@media(max-width:700px){.dflow>.dbox{padding-left:9%}}
+@media(max-width:700px){.dflow>.dbox{padding-left:6%;grid-template-columns:7.2em minmax(0,1fr)}}
+/* 流通粗利の見出しも同じ形 */
+.dhead{display:grid;grid-template-columns:8.5em minmax(0,1fr);align-items:baseline;text-align:left;padding:12px 44px 10px 18%}
+.dhead b,.dhead small{display:block;margin:0}
+.dhead .dgo{top:10px;right:-4px}
+@media(max-width:700px){.dhead{grid-template-columns:7.2em minmax(0,1fr);padding:12px 34px 8px 6%}}
+.dflow>.dbox{padding-left:115px}.dhead{padding-left:103px}
+@media(max-width:700px){.dflow>.dbox{padding-left:22px}.dhead{padding-left:14px}}
+/* 流通粗利の見出しは元の形（中央・2行） */
+.dhead,.dhead{display:block;text-align:center;padding:14px 16px 4px}
+.dhead small{margin-top:2px}
+.dhead .dgo{top:8px;right:0}
+@media(max-width:700px){.dhead{padding:14px 16px 4px}}
+.dpill .dgo{display:inline-flex!important;margin:0 0 0 6px!important;vertical-align:-5px}
+.dpill .dgo.dsp{display:none!important}
+@media(max-width:900px){.dpill .dgo.dsp{display:inline-flex!important}.dpill .dgo.dpc{display:none!important}}
