@@ -148,18 +148,19 @@ function wf(id){if(!$(id))return;
   s+=`<text x="${L}" y="12">単位：百万円</text>`;box.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${s}</svg>`;
 }
 function fut(id){if(!$(id))return;
-  const box=$(id),W=box.clientWidth,H=box.clientHeight,L=8,R=narrow0(W)?34:46,T=48,B=60,narrow=W<640;
+  const box=$(id),W=box.clientWidth,H=box.clientHeight,L=8,R=narrow0(W)?6:46,T=48,B=60,narrow=W<640;
   const X=['FY20','FY21','FY22','FY23','FY24','FY25','FY26','FY27','FY28'],SUB=['実績','実績','実績','実績','実績','実績','実績','予想','目標'],GMV=[11,17,28,45,72,129,323,550,1000],GL=['11億','17億','28億','45億','72億','129億','323億','550億〜','1,000億〜'],GP=[45,74,154,278,310,543,1165,2100,4200],OP=[-320,-134,7,-186,73,27,96,375,2500],OPL=['▲320','▲134','7','▲186','73','27','96','375','1,200〜2,500'];
-  const n=X.length,step=(W-L-R)/n,mx=7000,mn=-700,z=T+(H-T-B)*mx/(mx-mn),ym=v=>z-(H-T-B)*v/(mx-mn),GM=1080,yg=v=>z-(z-T)*v/GM;let s='';
+  const n=X.length,step=(W-L-R)/n,mx=narrow0(W)?9000:7000,mn=narrow0(W)?-900:-700,z=T+(H-T-B)*mx/(mx-mn),ym=v=>z-(H-T-B)*v/(mx-mn),GM=1080,yg=v=>z-(z-T)*v/GM;let s='';
   const bw=Math.min(30,step*.27),fs=narrow?' data-s="font-size:9.5px"':'';
   const LY=X.map((f,i)=>yg(GMV[i])),adj=(i,y)=>i<6&&Math.abs(y-LY[i])<15?LY[i]-11:y;
-  [250,500,750,1000].forEach(v=>{s+=`<line x1="${L}" x2="${W-R}" y1="${yg(v)}" y2="${yg(v)}" stroke="var(--line)" stroke-dasharray="2 4"/><text x="${W-R+4}" y="${yg(v)+4}"${fs}>${v.toLocaleString()}億</text>`});
+  [250,500,750,1000].forEach(v=>{s+=`<line x1="${L}" x2="${W-R}" y1="${yg(v)}" y2="${yg(v)}" stroke="var(--line)" stroke-dasharray="2 4"/>${narrow?'':`<text x="${W-R+4}" y="${yg(v)+4}">${v.toLocaleString()}億</text>`}`});
   X.forEach((f,i)=>{const cx=L+step*i+step/2,fu=i>=7,dash=fu?' stroke="var(--red)" stroke-dasharray="3 2"':'';
     s+=`<g><title>${f}　流通粗利 ${GP[i].toLocaleString()}百万円</title><rect x="${cx-bw-1}" y="${ym(GP[i])}" width="${bw}" height="${z-ym(GP[i])}" rx="2" fill="var(--fl)"${dash}/></g>`;
-    s+=`<text x="${cx-bw/2-1}" y="${adj(i,ym(GP[i])-5)}" text-anchor="middle" class="v"${fs}>${i===8?'約':''}${GP[i].toLocaleString()}</text>`;
+    const gy=adj(i,ym(GP[i])-5);s+=`<text x="${cx-bw/2-1}" y="${gy}" text-anchor="middle" class="v"${fs}>${i===8?'約':''}${GP[i].toLocaleString()}</text>`;
     if(i===8){s+=`<g><title>FY28目標　還元前営業利益 1,200〜2,500百万円</title><rect x="${cx+1}" y="${ym(2500)}" width="${bw}" height="${ym(1200)-ym(2500)}" rx="2" fill="var(--red2)"/><rect x="${cx+1}" y="${ym(1200)}" width="${bw}" height="${z-ym(1200)}" fill="var(--red)"/></g>`}
     else{const v=OP[i],y0=Math.min(ym(v),z),h=Math.max(1,Math.abs(ym(v)-z));s+=`<g><title>${f}　還元前営業利益 ${OPL[i]}百万円</title><rect x="${cx+1}" y="${y0}" width="${bw}" height="${h}" rx="2" fill="var(--red)"${dash}/></g>`}
-    const v=OP[i];s+=`<text x="${cx+bw/2+1}" y="${v<0?ym(v)+12:adj(i,ym(i===8?2500:v)-5)}" text-anchor="middle" class="v rd"${fs}>${OPL[i]}</text>`;
+    const v=OP[i];let oy=v<0?ym(v)+12:adj(i,ym(i===8?2500:v)-5);if(narrow&&v>=0&&i<8&&Math.abs(oy-gy)<12)oy=Math.min(oy,gy)-11;
+    s+=(narrow&&i===8)?`<text x="${cx+bw/2+1}" y="${ym(2500)-17}" text-anchor="middle" class="v rd"${fs}>1,200〜</text><text x="${cx+bw/2+1}" y="${ym(2500)-5}" text-anchor="middle" class="v rd"${fs}>2,500</text>`:`<text x="${cx+bw/2+1}" y="${oy}" text-anchor="middle" class="v rd"${fs}>${OPL[i]}</text>`;
     s+=`<text x="${cx}" y="${H-B+16}" text-anchor="middle"${fs}>${f}${fu&&!narrow?' '+SUB[i]:''}</text><text x="${cx}" y="${H-B+33}" text-anchor="middle" class="v" data-s="font-size:${narrow?10:13}px${i===8?';fill:var(--red)':''}">${narrow&&fu?'':GL[i]}</text>${fu&&narrow?`<text x="${cx}" y="${H-B+48}" text-anchor="middle" class="v rd"${fs}>${SUB[i]}</text>`:''}`});
   // 流通総額：折れ線（右軸・億円）
   const P=X.map((f,i)=>[L+step*i+step/2,yg(GMV[i])]);
